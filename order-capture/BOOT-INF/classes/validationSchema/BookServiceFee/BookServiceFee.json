@@ -1,0 +1,144 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1647947054.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		"orderType",
+		"serviceFee"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"BookServiceFee"
+			],
+			"pattern": "BookServiceFee$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate",
+			"title": "Requestedcompletiondate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2022-03-22T08:22:49.207Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate",
+			"title": "Requestedstartdate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2022-03-22T08:22:49.207Z"
+			],
+			"pattern": "^.*$"
+		},
+		"serviceFee": {
+			"$id": "#root/serviceFee",
+			"title": "Servicefee",
+			"type": "array",
+			"default": [],
+			"items": {
+				"$id": "#root/serviceFee/items",
+				"title": "Items",
+				"type": "object",
+				"required": [
+					"serviceSeqId",
+					"chargeAmount",
+					"fromDate",
+					"toDate",
+					"chargeCode",
+					"feeCategory"
+				],
+				"properties": {
+					"serviceSeqId": {
+						"$id": "#root/serviceFee/items/serviceSeqId",
+						"title": "Serviceseqid",
+						"type": "string",
+						"default": "",
+						"examples": [
+							"121323"
+						],
+						"pattern": "[^,null]"
+					},
+					"chargeAmount": {
+						"$id": "#root/serviceFee/items/chargeAmount",
+						"title": "Chargeamount",
+						"type": "string",
+						"default": "",
+						"examples": [
+							"100"
+						],
+						"pattern": "[^,null]"
+					},
+					"fromDate": {
+						"$id": "#root/serviceFee/items/fromDate",
+						"title": "Fromdate",
+						"type": "string",
+						"default": "",
+						"examples": [
+							"2022-03-22T08:22:49.207Z"
+						],
+						"pattern": "[^,null]"
+					},
+					"toDate": {
+						"$id": "#root/serviceFee/items/toDate",
+						"title": "Todate",
+						"type": "string",
+						"default": "",
+						"examples": [
+							"2022-03-22T08:22:49.207Z"
+						],
+						"pattern": "[^,null]"
+					},
+					"chargeCode": {
+						"$id": "#root/serviceFee/items/chargeCode",
+						"title": "Chargecode",
+						"type": "string",
+						"default": "",
+						"examples": [
+							"string"
+						],
+						"pattern": "[^,null]"
+					},
+					"feeCategory": {
+						"$id": "#root/serviceFee/items/feeCategory",
+						"title": "Feecategory",
+						"type": "string",
+						"default": "",
+						"examples": [
+							"string"
+						],
+						"pattern": "[^,null]"
+					}
+				}
+			}
+		}
+	}
+}

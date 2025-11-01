@@ -1,0 +1,181 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#", 
+	"$id": "https://example.com/object1636605350.json", 
+	"title": "Root", 
+	"type": "object",
+	"required": [
+		"orderType",
+		"serviceManagement"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType", 
+			"title": "Ordertype", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"AdjustMainAccount"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"description": {
+			"$id": "#root/description", 
+			"title": "Description", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"externalId": {
+			"$id": "#root/externalId", 
+			"title": "Externalid", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate", 
+			"title": "Requestedcompletiondate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-05T08:17:23.512Z"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate", 
+			"title": "Requestedstartdate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-05T08:17:23.512Z"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"authentication": {
+			"$id": "#root/authentication", 
+			"title": "Authentication", 
+			"type": "object",
+			"required": [
+				"authType",
+				"authdId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType", 
+					"title": "Authtype", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"authdId": {
+					"$id": "#root/authentication/authdId", 
+					"title": "Authdid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "[^ ,null]"
+				}
+			}
+		}
+,
+		"serviceManagement": {
+			"$id": "#root/serviceManagement", 
+			"title": "Servicemanagement", 
+			"type": "object",
+			"required": [
+				"serviceId",
+				"adjustment"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/serviceManagement/serviceId", 
+					"title": "Serviceid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"6563000889"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"adjustment": {
+					"$id": "#root/serviceManagement/adjustment", 
+					"title": "Adjustment", 
+					"type": "object",
+					"required": [
+						"amount",
+						"negativeCredit",
+						"adjustmentType",
+						"adjustAction"
+					],
+					"properties": {
+						"amount": {
+							"$id": "#root/serviceManagement/adjustment/amount", 
+							"title": "Amount", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"10"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"negativeCredit": {
+							"$id": "#root/serviceManagement/adjustment/negativeCredit", 
+							"title": "Negativecredit", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"Y"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"reason": {
+							"$id": "#root/serviceManagement/adjustment/reason", 
+							"title": "Reason", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"adjustment"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"adjustmentType": {
+							"$id": "#root/serviceManagement/adjustment/adjustmentType", 
+							"title": "Adjustmenttype", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"MA"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"adjustAction": {
+							"$id": "#root/serviceManagement/adjustment/adjustAction", 
+							"title": "Adjustaction", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"INCR"
+							],
+							"pattern": "[^ ,null]"
+						}
+					}
+				}
+
+			}
+		}
+
+	}
+}

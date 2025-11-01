@@ -1,0 +1,171 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1637306312.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		"orderType",
+		"serviceManagement"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"StopAutoRenewal"
+			],
+			"pattern": "StopAutoRenewal$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate",
+			"title": "Requestedcompletiondate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-19T07:14:27.435Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate",
+			"title": "Requestedstartdate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-19T07:14:27.435Z"
+			],
+			"pattern": "^.*$"
+		},
+		"authentication": {
+			"$id": "#root/authentication",
+			"title": "Authentication",
+			"type": "object",
+			"required": [
+				"authType",
+				"authId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType",
+					"title": "Authtype",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"authId": {
+					"$id": "#root/authentication/authId",
+					"title": "Authid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "[^ ,null]"
+				}
+			}
+		},
+		"serviceManagement": {
+			"$id": "#root/serviceManagement",
+			"title": "Servicemanagement",
+			"type": "object",
+			"required": [
+				"serviceId",
+				"subscriptions"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/serviceManagement/serviceId",
+					"title": "Serviceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"9765432112"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"subscriptions": {
+					"$id": "#root/serviceManagement/subscriptions",
+					"title": "Subscriptions",
+					"type": "array",
+					"default": [],
+					"items": {
+						"$id": "#root/serviceManagement/subscriptions/items",
+						"title": "Items",
+						"type": "object",
+						"required": [
+							"subscriptionId"
+						],
+						"properties": {
+							"subscriptionId": {
+								"$id": "#root/serviceManagement/subscriptions/items/subscriptionId",
+								"title": "Subscriptionid",
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1232"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"autoRenewal": {
+								"$id": "#root/serviceManagement/subscriptions/items/autoRenewal",
+								"title": "Autorenewal",
+								"type": "string",
+								"default": "",
+								"examples": [
+									"0"
+								],
+								"pattern": "^.*$"
+							},
+							"planId": {
+								"$id": "#root/serviceManagement/subscriptions/items/planId",
+								"title": "Planid",
+								"type": "string",
+								"default": "",
+								"examples": [
+									"101"
+								],
+								"pattern": "^.*$"
+							},
+							"planName": {
+								"$id": "#root/serviceManagement/subscriptions/items/planName",
+								"title": "Planname",
+								"type": "string",
+								"default": "",
+								"examples": [
+									"italk100"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

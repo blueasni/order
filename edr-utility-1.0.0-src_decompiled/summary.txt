@@ -1,0 +1,9 @@
+Summary for edr-utility-1.0.0.jar
+Decompiled with CFR 0.152
+
+
+in.co.sixdee.bss.com.edr.EdrWritingService
+----------------------------
+
+modifyAttributes(in.co.sixdee.bss.om.model.dto.OrderFlowContext )
+  Unable to fully structure code

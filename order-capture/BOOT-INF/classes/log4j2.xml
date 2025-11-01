@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="INFO">
+	<Appenders>
+		<Console name="ConsoleAppender" target="SYSTEM_OUT">
+			<PatternLayout disableAnsi="false">
+				<pattern>[COM order-capture $${sys:instanceId}] %d{${LOG_DATEFORMAT_PATTERN:-yyyy-MM-dd HH:mm:ss.SSS}} %highlight{${LOG_LEVEL_PATTERN:-%5p}}{FATAL=red blink, ERROR=red, WARN=yellow bold, INFO=green, DEBUG=green bold, TRACE=blue} [%style{%-40.40C{1.}}{cyan} [%style{%-3L}{magenta}]::[%X{traceId} %X{requestId}] : %replace{%replace{%m}{\s*\"mpesaPin\":\s*(\"[^\"]+?([^.\/\"])\")?([0-9a-zA-Z])?}{"mpesaPin":"***"}}{\s*\"secretKey\":\s*(\"[^\"]+?([^.\/\"])\")?([0-9a-zA-Z])?}{"secretKey":"***"}%n${LOG_EXCEPTION_CONVERSION_WORD:-%wEx}</pattern>
+			</PatternLayout>
+		</Console>
+		<RollingFile name="LogToRollingFile"
+                     fileName="E:\capture_logs\app.log"
+                     filePattern="E:\capture_logs\app-%d{MM-dd-yyyy}-%i.log">
+			<PatternLayout disableAnsi="false">
+				<pattern>[COM order-capture $${sys:instanceId}] %d{${LOG_DATEFORMAT_PATTERN:-yyyy-MM-dd HH:mm:ss.SSS}} %highlight{${LOG_LEVEL_PATTERN:-%5p}}{FATAL=red blink, ERROR=red, WARN=yellow bold, INFO=green, DEBUG=green bold, TRACE=blue} [%style{%-40.40C{1.}}{cyan} [%style{%-3L}{magenta}]::[%X{traceId} %X{requestId}] : %replace{%replace{%m}{\s*\"mpesaPin\":\s*(\"[^\"]+?([^.\/\"])\")?([0-9a-zA-Z])?}{"mpesaPin":"***"}}{\s*\"secretKey\":\s*(\"[^\"]+?([^.\/\"])\")?([0-9a-zA-Z])?}{"secretKey":"***"}%n${LOG_EXCEPTION_CONVERSION_WORD:-%wEx}</pattern>
+			</PatternLayout>
+			<Policies>
+				<TimeBasedTriggeringPolicy interval="1"
+                                           modulate="true"/>
+				<SizeBasedTriggeringPolicy size="100 MB"/>
+			</Policies>
+			<DefaultRolloverStrategy max="10"/>
+		</RollingFile>
+		<!-- edr log -->
+		<RollingFile name="EDRAppender"
+                     fileName="E:\capture_logs\edr.txt"
+                     filePattern="E:\capture_logs\edr-%d{MM-dd-yyyy}-%i.txt">
+			<PatternLayout>
+				<Pattern>%m\n</Pattern>
+			</PatternLayout>
+			<Policies>
+				<TimeBasedTriggeringPolicy interval="1"
+                                           modulate="true"/>
+				<SizeBasedTriggeringPolicy size="10 MB"/>
+			</Policies>
+		</RollingFile>
+	</Appenders>
+	<Loggers>
+		<AsyncRoot level="INFO" includeLocation="false">
+			<AppenderRef ref="ConsoleAppender"/>
+			<AppenderRef ref="LogToRollingFile"/>
+		</AsyncRoot>
+		<AsyncLogger name="in.co.sixdee.bss.com.edr.EdrWritingService">
+			<AppenderRef ref="EDRAppender"/>
+		</AsyncLogger>
+	</Loggers>
+</Configuration>

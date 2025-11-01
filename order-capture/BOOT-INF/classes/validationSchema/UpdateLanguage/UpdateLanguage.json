@@ -1,0 +1,95 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1635833410.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		"orderType",
+		"externalId",
+		"serviceManagement"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"UpdateLanguageId"
+			],
+			"pattern": "UpdateLanguage$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate",
+			"title": "Requestedcompletiondate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-10-20T05:39:16.795Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate",
+			"title": "Requestedstartdate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-10-20T05:39:16.795Z"
+			],
+			"pattern": "^.*$"
+		},
+		"serviceManagement": {
+			"$id": "#root/serviceManagement",
+			"title": "Servicemanagement",
+			"type": "object",
+			"required": [
+				"serviceId",
+				"languageId"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/serviceManagement/serviceId",
+					"title": "Serviceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1234512412"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"languageId": {
+					"$id": "#root/serviceManagement/languageId",
+					"title": "Languageid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1"
+					],
+					"pattern": "[^ ,null]"
+				}
+			}
+		}
+	}
+}

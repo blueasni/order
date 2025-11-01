@@ -1,0 +1,72 @@
+package in.co.sixdee.bss.com.ordercapture.config.util.constants;
+
+public class OrderTypes {
+   public static final String ONBOARDING = "Onboarding";
+   public static final String ACCOUNT_CREATION = "AccountCreation";
+   public static final String ADD_SUBSCRIPTION = "AddSubscription";
+   public static final String CHANGE_SUBSCRIPTION = "ChangeSubscription";
+   public static final String CANCEL_SUBSCRIPTION = "CancelSubscription";
+   public static final String SUSPEND_SERVICE = "Suspend";
+   public static final String RESUME_SERVICE = "Resume";
+   public static final String TERMINATE_SERVICE = "TerminateService";
+   public static final String CHANGE_RISK_CATEGORY = "ChangeRiskCategory";
+   public static final String CREATE_ADJUSTMENT = "CreateAdjustment";
+   public static final String CREATE_SAFE_CUSTODY = "SafeCustody";
+   public static final String UPDATE_SAFE_CUSTODY = "UpdateSafeCustody";
+   public static final String CANCEL_SAFE_CUSTODY = "CancelSafeCustody";
+   public static final String MAKE_PAYMENT = "MakePayment";
+   public static final String CHANGE_MSISDN = "ChangeMsisdn";
+   public static final String TRANSFER_OF_OWNERSHIP = "TransferOfOwnership";
+   public static final String TRANSFER_OF_SERVICE = "TransferOfService";
+   public static final String CHANGE_SIM = "ChangeSim";
+   public static final String UPDATE_ACCOUNT = "UpdateAccount";
+   public static final String UPDATE_SERVICE = "UpdateService";
+   public static final String BOOK_DEPOSIT = "BookDeposit";
+   public static final String RESUME_SUBSCRIPTION = "ResumeSubscription";
+   public static final String SUSPEND_SUBSCRIPTION = "SuspendSubscription";
+   public static final String UPDATE_PROFILE = "UpdateProfile";
+   public static final String CREATE_PROFILE = "CreateProfile";
+   public static final String UPDATE_IDENTIFICATION = "UpdateIdentification";
+   public static final String DELETE_IDENTIFICATION = "DeleteIdentification";
+   public static final String UPDATE_PROFILE_ADDRESS = "UpdateProfileAddress";
+   public static final String UPDATE_ACCOUNT_ADDRESS = "UpdateAccountAddress";
+   public static final String UPDATE_SERVICE_ADDRESS = "UpdateServiceAddress";
+   public static final String EXTEND_SUBSCRIBER_VALIDITY = "ExtendSubscriberValidity";
+   public static final String ADJUST_MAIN_ACCOUNT = "AdjustMainAccount";
+   public static final String UPDATE_STARTER_PACK_KYC = "UpdateStarterPackKYC";
+   public static final String CONNECTION_MIGRATION = "ConnectionMigration";
+   public static final String CREATE_DOCUMENT = "CreateDocument";
+   public static final String UPDATE_DOCUMENT = "UpdateDocument";
+   public static final String DELETE_DOCUMENT = "DeleteDocument";
+   public static final String STARTERPACK_PROVISIONING = "StarterPackProvisioning";
+   public static final String ADD_SERVICE = "AddService";
+   public static final String RELOCATION = "Relocation";
+   public static final String ADD_SERVICE_TO_NEW_ACCOUNT = "AddServiceToNewAccount";
+   public static final String ATTACH_CONTACT = "AttachContact";
+   public static final String DETACH_CONTACT = "DetachContact";
+   public static final String CREDIT_REFUND = "CreditRefund";
+   public static final String CL_PAYMENT_APPROVAL = "CL-Payment-Approval";
+   public static final String CM_PAYMENT_APPROVAL = "CM-Payment-Approval";
+   public static final String UPDATE_CREDIT_LIMIT = "UpdateCreditLimit";
+   public static final String LOYALTY_UPDATE_ACCOUNT = "LoyaltyAccountUpdate";
+   public static final String LOYALTY_ENROLLMENT = "LoyaltyEnrollment";
+   public static final String MANAGE_PRIMARY_NUMBER_NOTIFICATION = "ManagePrimaryNumberNotifications";
+   public static final String CREATE_SERVICE_ORDER_TYPES = "Onboarding,AddService,AddServiceToNewAccount,Batch-Parent-Onboarding,Batch-Parent-AddService,Batch-Parent-AddServiceToNewAccount";
+   public static final String BATCH_ORDER_TYPES_WITH_COMMON_FLOW = "ConnectionMigration,LoyaltyAccountUpdate,LoyaltyEnrollment,TransferOfService,UpdateCreditLimit,ChangeSubscription,AddMemberToGroup,RemoveMemberFromGroup,AddSubscription";
+   public static final String CREATE_FNF = "CreateFnf";
+   public static final String ADD_FNF_MEMBER = "AddFnfMember";
+   public static final String TOS_PAYMENT_APPROVAL = "TOS-Payment-Approval";
+   public static final String LMS_ACCOUNT_UPDATE_BATCH_DOCUMENT = "LMSAccountUpdate-Batch-Document";
+   public static final String LOYALTY_ENROLLMENT_ATTACHMENTS = "LoyaltyEnrollment-Attachments";
+   public static final String MOVE_TO_FWA = "MoveToFWA";
+   public static final String REMOVE_MEMBER_FROM_GROUP = "RemoveMemberFromGroup";
+   public static final String ADD_MEMBER_TO_GROUP = "AddMemberToGroup";
+   public static final String PLAN_UPGRADE_DOWNGRADE = "PlanUpgradeDowngrade";
+   public static final String TECHNOLOGY_CHANGE = "TechnologyChange";
+   public static final String LIFE_CYCLE_SYNC = "LifeCycleSync";
+   public static final String MPESA_BUNDLE_PURCHASE = "MpesaBundlePurchase";
+   public static final String TRANSFER_OF_SERVICE_BULK = "TransferOfServiceBulk";
+
+   private OrderTypes() {
+   }
+}

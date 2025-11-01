@@ -1,0 +1,93 @@
+schema {
+    query: Query
+}
+type Query{
+    searchOrders(filter: OrderFilter):[Order!]
+}
+
+type Order{
+  orderId:Long!
+  externalId:String
+  type:String
+  category:String
+  description:String
+  state:String
+  stateReason:String
+  channel:String
+  createdBy: String
+  lastModifiedBy: String
+  subOrders (filter: SubOrderFilter):[SubOrder!]
+  orderRelatedParty (filter: OrderRelatedPartyFilter):[OrderRelatedParty!]
+}
+
+type SubOrder{
+  id: Long!
+  orderId: Long
+  action: String
+  state: String
+  createdBy: String
+  lastModifiedBy: String
+  orderProductDetails (filter: OrderProductDetailsFilter):[OrderProductDetails!]
+}
+
+type OrderRelatedParty{
+  id: Long!
+  orderId: Long
+  partyId: String
+  partyName: String 
+  partyRole: String
+  partyType: String
+  href: String
+  createdBy: String
+  lastModifiedBy: String
+}
+
+type OrderProductDetails{
+  id: Long!
+  subOrderId: Long
+  productOfferingId: String 
+  productOfferingName: String
+  productOfferingType: String
+  productOfferingVersion: String
+  href: String
+  createdBy: String
+  lastModifiedBy: String
+}
+
+input OrderFilter {
+   state: StringExpression
+    
+   and: [OrderFilter!]
+   or: [OrderFilter!]
+   not: OrderFilter
+}
+
+input SubOrderFilter {
+   action : StringExpression
+
+     and: [SubOrderFilter!]
+     or: [SubOrderFilter!]
+     not: SubOrderFilter
+}
+
+input OrderRelatedPartyFilter {
+   partyId : StringExpression
+
+     and: [OrderRelatedPartyFilter!]
+     or: [OrderRelatedPartyFilter!]
+     not: OrderRelatedPartyFilter
+}
+
+input OrderProductDetailsFilter {
+   productOfferingId : StringExpression
+
+     and: [OrderProductDetailsFilter!]
+     or: [OrderProductDetailsFilter!]
+     not: OrderProductDetailsFilter
+}
+
+input StringExpression {
+   equals: String
+   contains: String
+   in: [String!]
+}

@@ -1,0 +1,164 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#", 
+	"$id": "https://example.com/object1635871200.json", 
+	"title": "Root", 
+	"type": "object",
+	"required": [
+		"orderType",
+		"paymentPreference"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType", 
+			"title": "Ordertype", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"UpdatePaymentPreference"
+			],
+			"pattern": "^.*$"
+		},
+		"description": {
+			"$id": "#root/description", 
+			"title": "Description", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId", 
+			"title": "Externalid", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"authentication": {
+			"$id": "#root/authentication", 
+			"title": "Authentication", 
+			"type": "object",
+			"required": [
+				"authType",
+				"authdId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType", 
+					"title": "Authtype", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "^.*$"
+				},
+				"authdId": {
+					"$id": "#root/authentication/authdId", 
+					"title": "Authdid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "^.*$"
+				}
+			}
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate", 
+			"title": "Requestedcompletiondate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-02T08:22:42.866Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate", 
+			"title": "Requestedstartdate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-02T08:22:42.866Z"
+			],
+			"pattern": "^.*$"
+		},
+		"paymentPreference": {
+			"$id": "#root/paymentPreference", 
+			"title": "Paymentpreference", 
+			"type": "object",
+			"required": [
+				"subscriberId",
+				"subscriberLevel",
+				"preferences"
+			],
+			"properties": {
+				"subscriberId": {
+					"$id": "#root/paymentPreference/subscriberId", 
+					"title": "Subscriberid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"10662"
+					],
+					"pattern": "^.*$"
+				},
+				"subscriberLevel": {
+					"$id": "#root/paymentPreference/subscriberLevel", 
+					"title": "Subscriberlevel", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"0"
+					],
+					"pattern": "^.*$"
+				},
+				"preferences": {
+					"$id": "#root/paymentPreference/preferences", 
+					"title": "Preferences", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/paymentPreference/preferences/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"paymentPreferenceId",
+							"paymentPreferenceName"
+						],
+						"properties": {
+							"paymentPreferenceId": {
+								"$id": "#root/paymentPreference/preferences/items/paymentPreferenceId", 
+								"title": "Paymentpreferenceid", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"0"
+								],
+								"pattern": "^.*$"
+							},
+							"paymentPreferenceName": {
+								"$id": "#root/paymentPreference/preferences/items/paymentPreferenceName", 
+								"title": "Paymentpreferencename", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"CASH"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+
+				}
+			}
+		}
+	}
+}

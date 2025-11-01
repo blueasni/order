@@ -1,0 +1,147 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1638515037.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		"orderType",
+		"documentDetails"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"DeleteDocument"
+			],
+			"pattern": "DeleteDocument$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"authentication": {
+			"$id": "#root/authentication",
+			"title": "Authentication",
+			"type": "object",
+			"required": [
+				"authType",
+				"authId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType",
+					"title": "Authtype",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "^.*$"
+				},
+				"authId": {
+					"$id": "#root/authentication/authId",
+					"title": "Authid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "^.*$"
+				}
+			}
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate",
+			"title": "Requestedcompletiondate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-12-03T06:53:32.636Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate",
+			"title": "Requestedstartdate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-12-03T06:53:32.636Z"
+			],
+			"pattern": "^.*$"
+		},
+		"documentDetails": {
+			"$id": "#root/documentDetails",
+			"title": "Documentdetails",
+			"type": "object",
+			"required": [
+				"kycReferenceId",
+				"subscriberId",
+				"subscriberLevel",
+				"isIdDocument"
+			],
+			"properties": {
+				"kycReferenceId": {
+					"$id": "#root/documentDetails/kycReferenceId",
+					"title": "Kycreferenceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"string"
+					],
+					"pattern": "[^,null]"
+				},
+				"subscriberId": {
+					"$id": "#root/documentDetails/subscriberId",
+					"title": "Subscriberid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"string"
+					],
+					"pattern": "[^,null]"
+				},
+				"subscriberLevel": {
+					"$id": "#root/documentDetails/subscriberLevel",
+					"title": "Subscriberlevel",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"string"
+					],
+					"pattern": "[^,null]"
+				},
+				"isIdDocument": {
+					"$id": "#root/documentDetails/isIdDocument",
+					"title": "Isiddocument",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"true"
+					],
+					"pattern": "[^,null]"
+				}
+			}
+		}
+	}
+}

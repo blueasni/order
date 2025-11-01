@@ -1,0 +1,168 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1641374590.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		"orderType",
+		"adjustment"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"CreateAdjustment"
+			],
+			"pattern": "CreateAdjustment$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate",
+			"title": "Requestedcompletiondate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2022-01-05T08:13:20.723Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate",
+			"title": "Requestedstartdate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2022-01-05T08:13:20.723Z"
+			],
+			"pattern": "^.*$"
+		},
+		"adjustment": {
+			"$id": "#root/adjustment",
+			"title": "Adjustment",
+			"type": "object",
+			"required": [
+				"serviceId",
+				"adjustmentAmount"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/adjustment/serviceId",
+					"title": "Serviceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"90876543213"
+					],
+					"pattern": "[^,null]"
+				},
+				"adjustmentAmount": {
+					"$id": "#root/adjustment/adjustmentAmount",
+					"title": "Adjustmentamount",
+					"type": "integer",
+					"examples": [
+						0
+					],
+					"default": 0
+				},
+				"adjustmentReason": {
+					"$id": "#root/adjustment/adjustmentReason",
+					"title": "Adjustmentreason",
+					"type": "integer",
+					"examples": [
+						0
+					],
+					"default": 0
+				},
+				"adjustmentType": {
+					"$id": "#root/adjustment/adjustmentType",
+					"title": "Adjustmenttype",
+					"type": "string",
+					"examples": [
+						0
+					],
+					"pattern": "^.*$"
+				},
+				"applyImmediate": {
+					"$id": "#root/adjustment/applyImmediate",
+					"title": "Applyimmediate",
+					"type": "integer",
+					"examples": [
+						0
+					],
+					"default": 0
+				},
+				"category": {
+					"$id": "#root/adjustment/category",
+					"title": "Category",
+					"type": "integer",
+					"examples": [
+						0
+					],
+					"default": 0
+				},
+				"categoryReferenceId": {
+					"$id": "#root/adjustment/categoryReferenceId",
+					"title": "Categoryreferenceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"string"
+					],
+					"pattern": "^.*$"
+				},
+				"chargeCode": {
+					"$id": "#root/adjustment/chargeCode",
+					"title": "Chargecode",
+					"type": "integer",
+					"examples": [
+						0
+					],
+					"default": 0
+				},
+				"comments": {
+					"$id": "#root/adjustment/comments",
+					"title": "Comments",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"string"
+					],
+					"pattern": "^.*$"
+				},
+				"requestDate": {
+					"$id": "#root/adjustment/requestDate",
+					"title": "Requestdate",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"2022-01-05T08:06:13.669Z"
+					],
+					"pattern": "^.*$"
+				}
+			}
+		}
+	}
+}

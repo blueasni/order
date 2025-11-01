@@ -1,0 +1,380 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#", 
+	"$id": "https://example.com/object1640940931.json", 
+	"title": "Root", 
+	"type": "object",
+	"required": [
+		"orderType",
+		"serviceManagement"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType", 
+			"title": "Ordertype", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"UpdateCreditLimit"
+			],
+			"pattern": "^UpdateCreditLimit$"
+		},
+		"description": {
+			"$id": "#root/description", 
+			"title": "Description", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId", 
+			"title": "Externalid", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate", 
+			"title": "Requestedcompletiondate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-12-31T07:11:43.422Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate", 
+			"title": "Requestedstartdate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-12-31T07:11:43.422Z"
+			],
+			"pattern": "^.*$"
+		},
+		"serviceManagement": {
+			"$id": "#root/serviceManagement", 
+			"title": "Servicemanagement", 
+			"type": "object",
+			"required": [
+				"serviceId",
+				"creditLimitInfo"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/serviceManagement/serviceId", 
+					"title": "Serviceid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1006108205"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"creditLimitInfo": {
+					"$id": "#root/serviceManagement/creditLimitInfo", 
+					"title": "Creditlimitinfo", 
+					"type": "object",
+					"required": [
+						"creditLimit"
+					],
+					"properties": {
+						"creditLimit": {
+							"$id": "#root/serviceManagement/creditLimitInfo/creditLimit", 
+							"title": "Creditlimit", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"100"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"creditClass": {
+							"$id": "#root/serviceManagement/creditLimitInfo/creditClass", 
+							"title": "Creditclass", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"8"
+							],
+							"pattern": "^.*$"
+						},
+						"comment": {
+							"$id": "#root/serviceManagement/creditLimitInfo/comment", 
+							"title": "Comment", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"updating credit limit"
+							],
+							"pattern": "^.*$"
+						}
+					}
+				}
+
+			}
+		}
+,
+		"payment": {
+			"$id": "#root/payment", 
+			"title": "Payment", 
+			"type": "object",
+			"required": [
+				
+				"amount",
+				"totalAmount",
+				"collectionSourceType",
+				"collectionId",
+				"comment",
+				"currencyCode",
+				
+				"transactionId",
+				"paymentDetail"
+			],
+			"properties": {
+				"accounId": {
+					"$id": "#root/payment/accounId", 
+					"title": "Accounid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"35435435"
+					],
+					"pattern": "^.*$"
+				},
+				"upfrontPayment": {
+					"$id": "#root/payment/upfrontPayment", 
+					"title": "Upfrontpayment", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"true"
+					],
+					"pattern": "^.*$"
+				},
+				"isPaymentCollected": {
+					"$id": "#root/payment/isPaymentCollected", 
+					"title": "Ispaymentcollected", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"true"
+					],
+					"pattern": "^.*$"
+				},
+				"amount": {
+					"$id": "#root/payment/amount", 
+					"title": "Amount", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"60.0"
+					],
+					"pattern": "^.*$"
+				},
+				"totalAmount": {
+					"$id": "#root/payment/totalAmount", 
+					"title": "Totalamount", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"60.0"
+					],
+					"pattern": "^.*$"
+				},
+				"collectionSourceType": {
+					"$id": "#root/payment/collectionSourceType", 
+					"title": "Collectionsourcetype", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"NORMAL"
+					],
+					"pattern": "^.*$"
+				},
+				"collectionId": {
+					"$id": "#root/payment/collectionId", 
+					"title": "Collectionid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"12"
+					],
+					"pattern": "^.*$"
+				},
+				"comment": {
+					"$id": "#root/payment/comment", 
+					"title": "Comment", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"order payment"
+					],
+					"pattern": "^.*$"
+				},
+				"currencyCode": {
+					"$id": "#root/payment/currencyCode", 
+					"title": "Currencycode", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"USD"
+					],
+					"pattern": "^.*$"
+				},
+				"invoiceIds": {
+					"$id": "#root/payment/invoiceIds", 
+					"title": "Invoiceids", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1001"
+					],
+					"pattern": "^.*$"
+				},
+				"invoiceAmounts": {
+					"$id": "#root/payment/invoiceAmounts", 
+					"title": "Invoiceamounts", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"11"
+					],
+					"pattern": "^.*$"
+				},
+				"collectionDate": {
+					"$id": "#root/payment/collectionDate", 
+					"title": "Collectiondate", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"2021-12-31T07:11:43.422Z"
+					],
+					"pattern": "^.*$"
+				},
+				"transactionId": {
+					"$id": "#root/payment/transactionId", 
+					"title": "Transactionid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"13213234234"
+					],
+					"pattern": "^.*$"
+				},
+				"paymentDetail": {
+					"$id": "#root/payment/paymentDetail", 
+					"title": "Paymentdetail", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/payment/paymentDetail/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"paymentMode",
+							"referenceExternalId",
+							"amountPaid",
+							"cardNumber",
+							"chequeNo",
+							"ddNo",
+							"chequeDate",
+							"certificateNumber"
+						],
+						"properties": {
+							"paymentMode": {
+								"$id": "#root/payment/paymentDetail/items/paymentMode", 
+								"title": "Paymentmode", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1"
+								],
+								"pattern": "^.*$"
+							},
+							"referenceExternalId": {
+								"$id": "#root/payment/paymentDetail/items/referenceExternalId", 
+								"title": "Referenceexternalid", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"4604"
+								],
+								"pattern": "^.*$"
+							},
+							"amountPaid": {
+								"$id": "#root/payment/paymentDetail/items/amountPaid", 
+								"title": "Amountpaid", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"11.0"
+								],
+								"pattern": "^.*$"
+							},
+							"cardNumber": {
+								"$id": "#root/payment/paymentDetail/items/cardNumber", 
+								"title": "Cardnumber", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"4453"
+								],
+								"pattern": "^.*$"
+							},
+							"chequeNo": {
+								"$id": "#root/payment/paymentDetail/items/chequeNo", 
+								"title": "Chequeno", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1321323232"
+								],
+								"pattern": "^.*$"
+							},
+							"ddNo": {
+								"$id": "#root/payment/paymentDetail/items/ddNo", 
+								"title": "Ddno", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"232324343434"
+								],
+								"pattern": "^.*$"
+							},
+							"chequeDate": {
+								"$id": "#root/payment/paymentDetail/items/chequeDate", 
+								"title": "Chequedate", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"2021-12-31T07:11:43.422Z"
+								],
+								"pattern": "^.*$"
+							},
+							"certificateNumber": {
+								"$id": "#root/payment/paymentDetail/items/certificateNumber", 
+								"title": "Certificatenumber", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"21424234234324"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+
+				}
+			}
+		}
+
+	}
+}

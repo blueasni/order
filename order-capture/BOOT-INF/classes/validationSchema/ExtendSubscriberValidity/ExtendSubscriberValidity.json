@@ -1,0 +1,149 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#", 
+	"$id": "https://example.com/object1636570345.json", 
+	"title": "Root", 
+	"type": "object",
+	"required": [
+		"orderType",
+		"serviceManagement"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType", 
+			"title": "Ordertype", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"ExtendSubscriberValidity"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"description": {
+			"$id": "#root/description", 
+			"title": "Description", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"externalId": {
+			"$id": "#root/externalId", 
+			"title": "Externalid", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate", 
+			"title": "Requestedcompletiondate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-05T08:02:51.833Z"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate", 
+			"title": "Requestedstartdate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-05T08:02:51.833Z"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"authentication": {
+			"$id": "#root/authentication", 
+			"title": "Authentication", 
+			"type": "object",
+			"required": [
+				"authType",
+				"authdId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType", 
+					"title": "Authtype", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"authdId": {
+					"$id": "#root/authentication/authdId", 
+					"title": "Authdid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "[^ ,null]"
+				}
+			}
+		}
+,
+		"serviceManagement": {
+			"$id": "#root/serviceManagement", 
+			"title": "Servicemanagement", 
+			"type": "object",
+			"required": [
+				"serviceId",
+				"validity"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/serviceManagement/serviceId", 
+					"title": "Serviceid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"9876543212"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"validity": {
+					"$id": "#root/serviceManagement/validity", 
+					"title": "Validity", 
+					"type": "object",
+					"required": [
+						"offsetUnit",
+						"offsetValue"
+					],
+					"properties": {
+						"offsetUnit": {
+							"$id": "#root/serviceManagement/validity/offsetUnit", 
+							"title": "Offsetunit", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"Y"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"offsetValue": {
+							"$id": "#root/serviceManagement/validity/offsetValue", 
+							"title": "Offsetvalue", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"30"
+							],
+							"pattern": "[^ ,null]"
+						}
+					}
+				}
+
+			}
+		}
+
+	}
+}

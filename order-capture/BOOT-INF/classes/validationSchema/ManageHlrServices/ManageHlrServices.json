@@ -1,0 +1,111 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1637316784.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		 "orderType",
+		 "serviceManagement"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"ManageHlrServices"
+			],
+			"pattern": "ManageHlrServices$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"manage hlr services order"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"121312312321341243124"
+			],
+			"pattern": "^.*$"
+		},
+		"serviceManagement": {
+			"$id": "#root/serviceManagement",
+			"title": "Servicemanagement",
+			"type": "object",
+			"required": [
+				"serviceId",
+				"hlrServices"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/serviceManagement/serviceId",
+					"title": "Serviceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"121321323"
+					],
+					"pattern": "[^,null]"
+				},
+				"hlrServices": {
+					"$id": "#root/serviceManagement/hlrServices",
+					"title": "Hlrservices",
+					"type": "array",
+					"default": [],
+					"items": {
+						"$id": "#root/serviceManagement/hlrServices/items",
+						"title": "Items",
+						"type": "object",
+						"required": [
+							"name",
+							"status",
+							"b_msisdn"
+						],
+						"properties": {
+							"name": {
+								"$id": "#root/serviceManagement/hlrServices/items/name",
+								"title": "Name",
+								"type": "string",
+								"default": "",
+								"examples": [
+									"cfb"
+								],
+								"pattern": "[^,null]"
+							},
+							"status": {
+								"$id": "#root/serviceManagement/hlrServices/items/status",
+								"title": "Status",
+								"type": "boolean",
+								"examples": [
+									true
+								],
+								"default": true
+							},
+							"b_msisdn": {
+								"$id": "#root/serviceManagement/hlrServices/items/b_msisdn",
+								"title": "B_msisdn",
+								"type": "string",
+								"default": "",
+								"examples": [
+									"987654321"
+								],
+								"pattern": "[^,null]"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

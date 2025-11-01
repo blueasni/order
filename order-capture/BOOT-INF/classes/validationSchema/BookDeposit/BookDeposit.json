@@ -1,0 +1,183 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1637570021.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		"orderType",
+		"deposit"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"BookDeposit"
+			],
+			"pattern": "BookDeposit$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate",
+			"title": "Requestedcompletiondate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-22T08:33:10.724Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate",
+			"title": "Requestedstartdate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-22T08:33:10.724Z"
+			],
+			"pattern": "^.*$"
+		},
+		"deposit": {
+			"$id": "#root/deposit",
+			"title": "Deposit",
+			"type": "object",
+			"required": [
+				"serviceId",
+				"depositAmount",
+				"bookingId",
+				"status",
+				"paymentDetails"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/deposit/serviceId",
+					"title": "Serviceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"2687819882"
+					],
+					"pattern": "[^,null]"
+				},
+				"depositAmount": {
+					"$id": "#root/deposit/depositAmount",
+					"title": "Depositamount",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"100"
+					],
+					"pattern": "[^,null]"
+				},
+				"bookingId": {
+					"$id": "#root/deposit/bookingId",
+					"title": "Bookingid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1"
+					],
+					"pattern": "[^,null]"
+				},
+				"depositType": {
+					"$id": "#root/deposit/depositType",
+					"title": "Deposittype",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1"
+					],
+					"pattern": "^.*$"
+				},
+				"currencyCode": {
+					"$id": "#root/deposit/currencyCode",
+					"title": "Currencycode",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"USD"
+					],
+					"pattern": "^.*$"
+				},
+				"amountPaid": {
+					"$id": "#root/deposit/amountPaid",
+					"title": "Amountpaid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"100"
+					],
+					"pattern": "^.*$"
+				},
+				"comment": {
+					"$id": "#root/deposit/comment",
+					"title": "Comment",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"service deposit"
+					],
+					"pattern": "^.*$"
+				},
+				"status": {
+					"$id": "#root/deposit/status",
+					"title": "Status",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"0"
+					],
+					"pattern": "[^,null]"
+				},
+				"paymentDetails": {
+					"$id": "#root/deposit/paymentDetails",
+					"title": "Paymentdetails",
+					"type": "array",
+					"default": [],
+					"items": {
+						"$id": "#root/deposit/paymentDetails/items",
+						"title": "Items",
+						"type": "object",
+						"required": [
+							"paymentMode"
+						],
+						"properties": {
+							"paymentMode": {
+								"$id": "#root/deposit/paymentDetails/items/paymentMode",
+								"title": "Paymentmode",
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1"
+								],
+								"pattern": "[^,null]"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

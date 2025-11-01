@@ -1,0 +1,1756 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#", 
+	"$id": "https://example.com/object1637039358.json", 
+	"title": "Root", 
+	"type": "object",
+	"required": [
+		"orderType",
+		"profile"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType", 
+			"title": "Ordertype", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Onboarding"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"description": {
+			"$id": "#root/description", 
+			"title": "Description", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Onboarding order"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"externalId": {
+			"$id": "#root/externalId", 
+			"title": "Externalid", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"121312312321341243124"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"profile": {
+			"$id": "#root/profile", 
+			"title": "Profile", 
+			"type": "object",
+			"required": [
+				"birthDate",
+				"familyName",
+				"givenName",
+				"nationality",
+				"title",
+				"partyCharacteristic",
+				"languageAbility",
+				"contactMedium",
+				"account"
+			],
+			"properties": {
+				"birthDate": {
+					"$id": "#root/profile/birthDate", 
+					"title": "Birthdate", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"18-04-1987"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"familyName": {
+					"$id": "#root/profile/familyName", 
+					"title": "Familyname", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Dink"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"givenName": {
+					"$id": "#root/profile/givenName", 
+					"title": "Givenname", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"john"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"nationality": {
+					"$id": "#root/profile/nationality", 
+					"title": "Nationality", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Portugese"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"title": {
+					"$id": "#root/profile/title", 
+					"title": "Title", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Mr"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"partyCharacteristic": {
+					"$id": "#root/profile/partyCharacteristic", 
+					"title": "Partycharacteristic", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/partyCharacteristic/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"name",
+							"valueType",
+							"value"
+						],
+						"properties": {
+							"name": {
+								"$id": "#root/profile/partyCharacteristic/items/name", 
+								"title": "Name", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"profileType"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"valueType": {
+								"$id": "#root/profile/partyCharacteristic/items/valueType", 
+								"title": "Valuetype", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"value": {
+								"$id": "#root/profile/partyCharacteristic/items/value", 
+								"title": "Value", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"0"
+								],
+								"pattern": "[^ ,null]"
+							}
+						}
+					}
+
+				},
+				"languageAbility": {
+					"$id": "#root/profile/languageAbility", 
+					"title": "Languageability", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/languageAbility/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"languageCode"
+						],
+						"properties": {
+							"languageCode": {
+								"$id": "#root/profile/languageAbility/items/languageCode", 
+								"title": "Languagecode", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1"
+								],
+								"pattern": "[^ ,null]"
+							}
+						}
+					}
+
+				},
+				"individualIdentification": {
+					"$id": "#root/profile/individualIdentification", 
+					"title": "Individualidentification", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/individualIdentification/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"identificationId",
+							"identificationType",
+							"issuingAuthority",
+							"issuingDate",
+							"validFor"
+						],
+						"properties": {
+							"attachment": {
+								"$id": "#root/profile/individualIdentification/items/attachment", 
+								"title": "Attachment", 
+								"type": "array",
+								"default": [],
+								"items":{
+									"$id": "#root/profile/individualIdentification/items/attachment/items", 
+									"title": "Items", 
+									"type": "object",
+									"required": [
+										
+									],
+									"properties": {
+										"content": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/content", 
+											"title": "Content", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"pdf"
+											],
+											"pattern": "[^ ,null]"
+										},
+										"description": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/description", 
+											"title": "Description", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"passport pdf"
+											],
+											"pattern": "[^ ,null]"
+										},
+										"mimeType": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/mimeType", 
+											"title": "Mimetype", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"pdf"
+											],
+											"pattern": "[^ ,null]"
+										},
+										"name": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/name", 
+											"title": "Name", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"passport copy"
+											],
+											"pattern": "[^ ,null]"
+										},
+										"url": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/url", 
+											"title": "Url", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"wwww.docsshare.com/customer11/passport/passport.pdf"
+											],
+											"pattern": "[^ ,null]"
+										},
+										"kycReferenceId": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/kycReferenceId", 
+											"title": "Kycreferenceid", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"121232323213"
+											],
+											"pattern": "[^ ,null]"
+										}
+									}
+								}
+
+							},
+							"identificationId": {
+								"$id": "#root/profile/individualIdentification/items/identificationId", 
+								"title": "Identificationid", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1321323213213"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"identificationType": {
+								"$id": "#root/profile/individualIdentification/items/identificationType", 
+								"title": "Identificationtype", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"issuingAuthority": {
+								"$id": "#root/profile/individualIdentification/items/issuingAuthority", 
+								"title": "Issuingauthority", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"ethiopian embassy"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"issuingDate": {
+								"$id": "#root/profile/individualIdentification/items/issuingDate", 
+								"title": "Issuingdate", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"2021-11-09"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"validFor": {
+								"$id": "#root/profile/individualIdentification/items/validFor", 
+								"title": "Validfor", 
+								"type": "object",
+								"required": [
+									
+								],
+								"properties": {
+									"endDateTime": {
+										"$id": "#root/profile/individualIdentification/items/validFor/endDateTime", 
+										"title": "Enddatetime", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"2001-11-10T07:00:43.894Z"
+										],
+										"pattern": "[^ ,null]"
+									},
+									"startDateTime": {
+										"$id": "#root/profile/individualIdentification/items/validFor/startDateTime", 
+										"title": "Startdatetime", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"2026-11-09T07:00:43.894Z"
+										],
+										"pattern": "[^ ,null]"
+									}
+								}
+							}
+
+						}
+					}
+
+				},
+				"contactMedium": {
+					"$id": "#root/profile/contactMedium", 
+					"title": "Contactmedium", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/contactMedium/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"mediumType",
+							"characteristic"
+						],
+						"properties": {
+							"preferred": {
+								"$id": "#root/profile/contactMedium/items/preferred", 
+								"title": "Preferred", 
+								"type": "boolean",
+								"examples": [
+									false
+								],
+								"default": true
+							},
+							"mediumType": {
+								"$id": "#root/profile/contactMedium/items/mediumType", 
+								"title": "Mediumtype", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"telephoneNumber"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"characteristic": {
+								"$id": "#root/profile/contactMedium/items/characteristic", 
+								"title": "Characteristic", 
+								"type": "object",
+								"required": [
+									
+									"contactType"
+								],
+								"properties": {
+									"phoneNumber": {
+										"$id": "#root/profile/contactMedium/items/characteristic/phoneNumber", 
+										"title": "Phonenumber", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"9381231283213"
+										],
+										"pattern": "[^ ,null]"
+									},
+									"contactType": {
+										"$id": "#root/profile/contactMedium/items/characteristic/contactType", 
+										"title": "Contacttype", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"smsNumber"
+										],
+										"pattern": "[^ ,null]"
+									}
+								}
+							}
+
+						}
+					}
+
+				},
+				"account": {
+					"$id": "#root/profile/account", 
+					"title": "Account", 
+					"type": "object",
+					"required": [
+						"name",
+						"preferredCurrency",
+						"contactMedium",
+						"serviceGroups"
+					],
+					"properties": {
+						"billcycleId": {
+							"$id": "#root/profile/account/billcycleId", 
+							"title": "Billcycleid", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"1"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"chargingPattern": {
+							"$id": "#root/profile/account/chargingPattern", 
+							"title": "Chargingpattern", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"2"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"languageId1": {
+							"$id": "#root/profile/account/languageId1", 
+							"title": "Languageid1", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"0"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"name": {
+							"$id": "#root/profile/account/name", 
+							"title": "Name", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"test account"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"remarks": {
+							"$id": "#root/profile/account/remarks", 
+							"title": "Remarks", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"string"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"title": {
+							"$id": "#root/profile/account/title", 
+							"title": "Title", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"Mr"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"preferredCurrency": {
+							"$id": "#root/profile/account/preferredCurrency", 
+							"title": "Preferredcurrency", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"ETB"
+							],
+							"pattern": "[^ ,null]"
+						},
+						"contactMedium": {
+							"$id": "#root/profile/account/contactMedium", 
+							"title": "Contactmedium", 
+							"type": "array",
+							"default": [],
+							"items":{
+								"$id": "#root/profile/account/contactMedium/items", 
+								"title": "Items", 
+								"type": "object",
+								"required": [
+									"mediumType",
+									"characteristic"
+								],
+								"properties": {
+									"mediumType": {
+										"$id": "#root/profile/account/contactMedium/items/mediumType", 
+										"title": "Mediumtype", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"address"
+										],
+										"pattern": "[^ ,null]"
+									},
+									"characteristic": {
+										"$id": "#root/profile/account/contactMedium/items/characteristic", 
+										"title": "Characteristic", 
+										"type": "object",
+										"required": [
+											
+										],
+										"properties": {
+											"contactType": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/contactType", 
+												"title": "Contacttype", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"billingAddress"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine1": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine1", 
+												"title": "Addrline1", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"house no 268"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine2": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine2", 
+												"title": "Addrline2", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"1000 ADDIS ABABA"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine3": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine3", 
+												"title": "Addrline3", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Kebele 1, 1302/29"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine4": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine4", 
+												"title": "Addrline4", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Addis Ababa"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine5": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine5", 
+												"title": "Addrline5", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Addis Ababa"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine6": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine6", 
+												"title": "Addrline6", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Shoa"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine7": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine7", 
+												"title": "Addrline7", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Achefer"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine8": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine8", 
+												"title": "Addrline8", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"1000"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine9": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine9", 
+												"title": "Addrline9", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"P.O. Box 1519"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine10": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine10", 
+												"title": "Addrline10", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"8.9806"
+												],
+												"pattern": "[^ ,null]"
+											},
+											"addrLine11": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine11", 
+												"title": "Addrline11", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"38.7578"
+												],
+												"pattern": "[^ ,null]"
+											}
+										}
+									}
+
+								}
+							}
+
+						},
+						"serviceGroups": {
+							"$id": "#root/profile/account/serviceGroups", 
+							"title": "Servicegroups", 
+							"type": "array",
+							"default": [],
+							"items":{
+								"$id": "#root/profile/account/serviceGroups/items", 
+								"title": "Items", 
+								"type": "object",
+								"required": [
+									"services"
+								],
+								"properties": {
+									"services": {
+										"$id": "#root/profile/account/serviceGroups/items/services", 
+										"title": "Services", 
+										"type": "array",
+										"default": [],
+										"items":{
+											"$id": "#root/profile/account/serviceGroups/items/services/items", 
+											"title": "Items", 
+											"type": "object",
+											"required": [
+												"serviceId",
+												"isSimPaired",
+												"name",
+												"languageId",
+												"connectionType"
+											],
+											"properties": {
+												"serviceId": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/serviceId", 
+													"title": "Serviceid", 
+													"type": "string",
+													"default": "",
+													"examples": [
+														"6563005203"
+													],
+													"pattern": "[^ ,null]"
+												},
+												"isSimPaired": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/isSimPaired", 
+													"title": "Issimpaired", 
+													"type": "string",
+													"default": "",
+													"examples": [
+														"false"
+													],
+													"pattern": "[^ ,null]"
+												},
+												"name": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/name", 
+													"title": "Name", 
+													"type": "string",
+													"default": "",
+													"examples": [
+														"GSM Service"
+													],
+													"pattern": "[^ ,null]"
+												},
+												"languageId": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/languageId", 
+													"title": "Languageid", 
+													"type": "string",
+													"default": "",
+													"examples": [
+														"1"
+													],
+													"pattern": "[^ ,null]"
+												},
+												"status": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/status", 
+													"title": "Status", 
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "[^ ,null]"
+												},
+												"serviceType": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/serviceType", 
+													"title": "Servicetype", 
+													"type": "string",
+													"default": "",
+													"examples": [
+														"GSM"
+													],
+													"pattern": "[^ ,null]"
+												},
+												"connectionType": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/connectionType", 
+													"title": "Connectiontype", 
+													"type": "string",
+													"default": "",
+													"examples": [
+														"prepaid"
+													],
+													"pattern": "[^ ,null]"
+												},
+												"contactMedium": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium", 
+													"title": "Contactmedium", 
+													"type": "array",
+													"default": [],
+													"items":{
+														"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items", 
+														"title": "Items", 
+														"type": "object",
+														"required": [
+															"mediumType",
+															"characteristic"
+														],
+														"properties": {
+															"mediumType": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/mediumType", 
+																"title": "Mediumtype", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"address"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"characteristic": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic", 
+																"title": "Characteristic", 
+																"type": "object",
+																"required": [
+																],
+																"properties": {
+																	"contactType": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/contactType", 
+																		"title": "Contacttype", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"residentialAddress"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine1": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine1", 
+																		"title": "Addrline1", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"house no 268"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine2": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine2", 
+																		"title": "Addrline2", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"1000 ADDIS ABABA"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine3": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine3", 
+																		"title": "Addrline3", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"Kebele 1, 1302/29"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine4": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine4", 
+																		"title": "Addrline4", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"Addis Ababa"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine5": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine5", 
+																		"title": "Addrline5", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"Addis Ababa"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine6": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine6", 
+																		"title": "Addrline6", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"Shoa"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine7": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine7", 
+																		"title": "Addrline7", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"Achefer"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine8": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine8", 
+																		"title": "Addrline8", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"1000"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine9": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine9", 
+																		"title": "Addrline9", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"P.O. Box 1519"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine10": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine10", 
+																		"title": "Addrline10", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"8.9806"
+																		],
+																		"pattern": "[^ ,null]"
+																	},
+																	"addrLine11": {
+																		"$id": "#root/profile/account/serviceGroups/items/services/items/contactMedium/items/characteristic/addrLine11", 
+																		"title": "Addrline11", 
+																		"type": "string",
+																		"default": "",
+																		"examples": [
+																			"38.7578"
+																		],
+																		"pattern": "[^ ,null]"
+																	}
+																}
+															}
+
+														}
+													}
+
+												},
+												"characteristics": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/characteristics", 
+													"title": "Characteristics", 
+													"type": "array",
+													"default": [],
+													"items":{
+														"$id": "#root/profile/account/serviceGroups/items/services/items/characteristics/items", 
+														"title": "Items", 
+														"type": "object",
+														"required": [
+															"name",
+															"valueType",
+															"value"
+														],
+														"properties": {
+															"name": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/characteristics/items/name", 
+																"title": "Name", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"ICCID"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"valueType": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/characteristics/items/valueType", 
+																"title": "Valuetype", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"string"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"value": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/characteristics/items/value", 
+																"title": "Value", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"8923016932932912481"
+																],
+																"pattern": "[^ ,null]"
+															}
+														}
+													}
+
+												},
+												"subscriptions": {
+													"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions", 
+													"title": "Subscriptions", 
+													"type": "array",
+													"default": [],
+													"items":{
+														"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items", 
+														"title": "Items", 
+														"type": "object",
+														"required": [
+															"planId",
+															"planName",
+															"planType"
+														],
+														"properties": {
+															"planId": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/planId", 
+																"title": "Planid", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"14"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"planName": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/planName", 
+																"title": "Planname", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"BP with 4 Addons Prepaid"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"planDesc": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/planDesc", 
+																"title": "Plandesc", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"BP with 4 Addons Prepaid"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"planType": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/planType", 
+																"title": "Plantype", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"0"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"upcVersion": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/upcVersion", 
+																"title": "Upcversion", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"8"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"activationDate": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/activationDate", 
+																"title": "Activationdate", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"2021-11-09T07:00:43.894Z"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"expiryDate": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/expiryDate", 
+																"title": "Expirydate", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"2021-11-09T07:00:43.894Z"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"autoRenewal": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/autoRenewal", 
+																"title": "Autorenewal", 
+																"type": "string",
+																"default": "",
+																"examples": [
+																	"0"
+																],
+																"pattern": "[^ ,null]"
+															},
+															"charges": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges", 
+																"title": "Charges", 
+																"type": "array",
+																"default": [],
+																"items":{
+																	"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items", 
+																	"title": "Items", 
+																	"type": "object",
+																	"required": [
+																		"upcChargeId",
+																		"upcChargeName",
+																		"chargeDesc",
+																		"chargeRecurranceType",
+																		"chargeCategory",
+																		"chargeFrequency",
+																		"amount",
+																		"chargeVersion"
+																	],
+																	"properties": {
+																		"upcChargeId": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/upcChargeId", 
+																			"title": "Upcchargeid", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"14"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"upcChargeName": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/upcChargeName", 
+																			"title": "Upcchargename", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"Preepaid BP"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeDesc": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeDesc", 
+																			"title": "Chargedesc", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"Preepaid BP"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeRecurranceType": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeRecurranceType", 
+																			"title": "Chargerecurrancetype", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"1"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeCategory": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeCategory", 
+																			"title": "Chargecategory", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"0"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeFrequency": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeFrequency", 
+																			"title": "Chargefrequency", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"0"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeType": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeType", 
+																			"title": "Chargetype", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"0"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeFactor": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeFactor", 
+																			"title": "Chargefactor", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"0"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeValidity": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeValidity", 
+																			"title": "Chargevalidity", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"0"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"quantity": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/quantity", 
+																			"title": "Quantity", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"1"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"rate": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/rate", 
+																			"title": "Rate", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"199.0"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeStartDate": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeStartDate", 
+																			"title": "Chargestartdate", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"2021-11-09T07:00:43.894Z"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeEndDate": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeEndDate", 
+																			"title": "Chargeenddate", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"2021-11-09T07:00:43.894Z"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"amount": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/amount", 
+																			"title": "Amount", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"199.0"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"chargeVersion": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/chargeVersion", 
+																			"title": "Chargeversion", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"1"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"isProrata": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/isProrata", 
+																			"title": "Isprorata", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"0"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"prorationFlag": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/charges/items/prorationFlag", 
+																			"title": "Prorationflag", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"0000"
+																			],
+																			"pattern": "[^ ,null]"
+																		}
+																	}
+																}
+
+															},
+															"cfss": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/cfss", 
+																"title": "Cfss", 
+																"type": "array",
+																"default": [],
+																"items":{
+																	"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/cfss/items", 
+																	"title": "Items", 
+																	"type": "object",
+																	"required": [
+																		"name"
+																	],
+																	"properties": {
+																		"id": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/cfss/items/id", 
+																			"title": "Id", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"24"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"name": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/cfss/items/name", 
+																			"title": "Name", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"CFSS_GSM_VOICE"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceType": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/cfss/items/serviceType", 
+																			"title": "Servicetype", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"1"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceClass": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/cfss/items/serviceClass", 
+																			"title": "Serviceclass", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"2"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"transportType": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/cfss/items/transportType", 
+																			"title": "Transporttype", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"5"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceCategory": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/cfss/items/serviceCategory", 
+																			"title": "Servicecategory", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"4"
+																			],
+																			"pattern": "[^ ,null]"
+																		}
+																	}
+																}
+
+															},
+															"prss": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss", 
+																"title": "Prss", 
+																"type": "array",
+																"default": [],
+																"items":{
+																	"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items", 
+																	"title": "Items", 
+																	"type": "object",
+																	"required": [
+																		"name"
+																	],
+																	"properties": {
+																		"id": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/id", 
+																			"title": "Id", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"76"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"name": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/name", 
+																			"title": "Name", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"PRS_SIM"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"href": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/href", 
+																			"title": "Href", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"http://10.0.0.91:8190/UPC/SOMServices/76"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceType": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/serviceType", 
+																			"title": "Servicetype", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"3"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceClass": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/serviceClass", 
+																			"title": "Serviceclass", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"2"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"transportType": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/transportType", 
+																			"title": "Transporttype", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"5"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceCategory": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/serviceCategory", 
+																			"title": "Servicecategory", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"4"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"characteristics": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics", 
+																			"title": "Characteristics", 
+																			"type": "array",
+																			"default": [],
+																			"items":{
+																				"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items", 
+																				"title": "Items", 
+																				"type": "object",
+																				"required": [
+																					"name",
+																					"value"
+																				],
+																				"properties": {
+																					"dataType": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items/dataType", 
+																						"title": "Datatype", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"String"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"isAttribute": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items/isAttribute", 
+																						"title": "Isattribute", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"0"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"isMandatory": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items/isMandatory", 
+																						"title": "Ismandatory", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"1"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"isPriceImpacting": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items/isPriceImpacting", 
+																						"title": "Ispriceimpacting", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"0"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"isOrderEntryAttribute": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items/isOrderEntryAttribute", 
+																						"title": "Isorderentryattribute", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"1"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"startDate": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items/startDate", 
+																						"title": "Startdate", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"2021-09-07"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"name": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items/name", 
+																						"title": "Name", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"IMSI"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"value": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/prss/items/characteristics/items/value", 
+																						"title": "Value", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"123129329130009"
+																						],
+																						"pattern": "[^ ,null]"
+																					}
+																				}
+																			}
+
+																		}
+																	}
+																}
+
+															},
+															"lrss": {
+																"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss", 
+																"title": "Lrss", 
+																"type": "array",
+																"default": [],
+																"items":{
+																	"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items", 
+																	"title": "Items", 
+																	"type": "object",
+																	"required": [
+																		"name"
+																	],
+																	"properties": {
+																		"id": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/id", 
+																			"title": "Id", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"86"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"name": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/name", 
+																			"title": "Name", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"LRS_MSISDN"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"href": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/href", 
+																			"title": "Href", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"http://10.0.0.91:8190/UPC/SOMServices/86"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceType": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/serviceType", 
+																			"title": "Servicetype", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"4"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceClass": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/serviceClass", 
+																			"title": "Serviceclass", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"1"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"transportType": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/transportType", 
+																			"title": "Transporttype", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"5"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"serviceCategory": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/serviceCategory", 
+																			"title": "Servicecategory", 
+																			"type": "string",
+																			"default": "",
+																			"examples": [
+																				"4"
+																			],
+																			"pattern": "[^ ,null]"
+																		},
+																		"characteristics": {
+																			"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics", 
+																			"title": "Characteristics", 
+																			"type": "array",
+																			"default": [],
+																			"items":{
+																				"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items", 
+																				"title": "Items", 
+																				"type": "object",
+																				"required": [
+																					"name",
+																					"value"
+																				],
+																				"properties": {
+																					"dataType": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items/dataType", 
+																						"title": "Datatype", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"String"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"isAttribute": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items/isAttribute", 
+																						"title": "Isattribute", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"0"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"isMandatory": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items/isMandatory", 
+																						"title": "Ismandatory", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"1"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"isPriceImpacting": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items/isPriceImpacting", 
+																						"title": "Ispriceimpacting", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"0"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"isOrderEntryAttribute": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items/isOrderEntryAttribute", 
+																						"title": "Isorderentryattribute", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"1"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"startDate": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items/startDate", 
+																						"title": "Startdate", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"2021-09-07"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"name": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items/name", 
+																						"title": "Name", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"MSISDN"
+																						],
+																						"pattern": "[^ ,null]"
+																					},
+																					"value": {
+																						"$id": "#root/profile/account/serviceGroups/items/services/items/subscriptions/items/lrss/items/characteristics/items/value", 
+																						"title": "Value", 
+																						"type": "string",
+																						"default": "",
+																						"examples": [
+																							"6563000883"
+																						],
+																						"pattern": "[^ ,null]"
+																					}
+																				}
+																			}
+
+																		}
+																	}
+																}
+
+															}
+														}
+													}
+
+												}
+											}
+										}
+
+									}
+								}
+							}
+
+						}
+					}
+				}
+
+			}
+		}
+,
+		"authentication": {
+			"$id": "#root/authentication", 
+			"title": "Authentication", 
+			"type": "object",
+			"required": [
+				"authType",
+				"authdId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType", 
+					"title": "Authtype", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"authdId": {
+					"$id": "#root/authentication/authdId", 
+					"title": "Authdid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "[^ ,null]"
+				}
+			}
+		}
+
+	}
+}

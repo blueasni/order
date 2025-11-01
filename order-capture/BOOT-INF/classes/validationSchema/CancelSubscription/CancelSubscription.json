@@ -1,0 +1,417 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#", 
+	"$id": "https://example.com/object1636122468.json", 
+	"title": "Root", 
+	"type": "object",
+	"required": [
+		"orderType",
+		"channel",
+		"orderItem"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType", 
+			"title": "Ordertype", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"CancelSubscription"
+			],
+			"pattern": "^CancelSubscription$"
+		},
+		"description": {
+			"$id": "#root/description", 
+			"title": "Description", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"authentication": {
+			"$id": "#root/authentication", 
+			"title": "Authentication", 
+			"type": "object",
+			"required": [
+				"authType",
+				"authdId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType", 
+					"title": "Authtype", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"authdId": {
+					"$id": "#root/authentication/authdId", 
+					"title": "Authdid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "[^ ,null]"
+				}
+			}
+		}
+,
+		"externalId": {
+			"$id": "#root/externalId", 
+			"title": "Externalid", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate", 
+			"title": "Requestedcompletiondate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-05T13:25:20.431Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate", 
+			"title": "Requestedstartdate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-05T13:25:20.431Z"
+			],
+			"pattern": "^.*$"
+		},
+		"channel": {
+			"$id": "#root/channel", 
+			"title": "Channel", 
+			"type": "array",
+			"default": [],
+			"items":{
+				"$id": "#root/channel/items", 
+				"title": "Items", 
+				"type": "object",
+				"required": [
+					"name"
+				],
+				"properties": {
+					"id": {
+						"$id": "#root/channel/items/id", 
+						"title": "Id", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"1"
+						],
+						"pattern": "^.*$"
+					},
+					"role": {
+						"$id": "#root/channel/items/role", 
+						"title": "Role", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"Used channel for order capture"
+						],
+						"pattern": "^.*$"
+					},
+					"name": {
+						"$id": "#root/channel/items/name", 
+						"title": "Name", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"CRM"
+						],
+						"pattern": "[^ ,null]"
+					}
+				}
+			}
+
+		},
+		"relatedParty": {
+			"$id": "#root/relatedParty", 
+			"title": "Relatedparty", 
+			"type": "array",
+			"default": [],
+			"items":{
+				"$id": "#root/relatedParty/items", 
+				"title": "Items", 
+				"type": "object",
+				"required": [
+					"id",
+					"name",
+					"role"
+				],
+				"properties": {
+					"id": {
+						"$id": "#root/relatedParty/items/id", 
+						"title": "Id", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"456-dd-df45"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"name": {
+						"$id": "#root/relatedParty/items/name", 
+						"title": "Name", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"Joe Doe"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"role": {
+						"$id": "#root/relatedParty/items/role", 
+						"title": "Role", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"Seller"
+						],
+						"pattern": "[^ ,null]"
+					}
+				}
+			}
+
+		},
+		"orderItem": {
+			"$id": "#root/orderItem", 
+			"title": "Orderitem", 
+			"type": "array",
+			"default": [],
+			"items":{
+				"$id": "#root/orderItem/items", 
+				"title": "Items", 
+				"type": "object",
+				"required": [
+					"id",
+					"action",
+					"itemCharacteristic",
+					"service",
+					"productOffering"
+				],
+				"properties": {
+					"id": {
+						"$id": "#root/orderItem/items/id", 
+						"title": "Id", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"1"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"action": {
+						"$id": "#root/orderItem/items/action", 
+						"title": "Action", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"delete"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"itemCharacteristic": {
+						"$id": "#root/orderItem/items/itemCharacteristic", 
+						"title": "Itemcharacteristic", 
+						"type": "array",
+						"default": [],
+						"items":{
+							"$id": "#root/orderItem/items/itemCharacteristic/items", 
+							"title": "Items", 
+							"type": "object",
+							"required": [
+								"name",
+								"valueType",
+								"value"
+							],
+							"properties": {
+								"name": {
+									"$id": "#root/orderItem/items/itemCharacteristic/items/name", 
+									"title": "Name", 
+									"type": "string",
+									"default": "",
+									"examples": [
+										"SUBSCRIPTION_ID"
+									],
+									"pattern": "[^ ,null]"
+								},
+								"valueType": {
+									"$id": "#root/orderItem/items/itemCharacteristic/items/valueType", 
+									"title": "Valuetype", 
+									"type": "string",
+									"default": "",
+									"examples": [
+										"string"
+									],
+									"pattern": "[^ ,null]"
+								},
+								"value": {
+									"$id": "#root/orderItem/items/itemCharacteristic/items/value", 
+									"title": "Value", 
+									"type": "string",
+									"default": "",
+									"examples": [
+										"121323"
+									],
+									"pattern": "[^ ,null]"
+								}
+							}
+						}
+
+					},
+					"service": {
+						"$id": "#root/orderItem/items/service", 
+						"title": "Service", 
+						"type": "object",
+						"required": [
+							"id"
+						],
+						"properties": {
+							"id": {
+								"$id": "#root/orderItem/items/service/id", 
+								"title": "Id", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"9765432112"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"name": {
+								"$id": "#root/orderItem/items/service/name", 
+								"title": "Name", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"GSM Service"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+,
+					"billingAccount": {
+						"$id": "#root/orderItem/items/billingAccount", 
+						"title": "Billingaccount", 
+						"type": "object",
+						"required": [
+							"id"
+						],
+						"properties": {
+							"id": {
+								"$id": "#root/orderItem/items/billingAccount/id", 
+								"title": "Id", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"453435"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"name": {
+								"$id": "#root/orderItem/items/billingAccount/name", 
+								"title": "Name", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"GSM Service"
+								],
+								"pattern": "[^ ,null]"
+							}
+						}
+					}
+,
+					"productOffering": {
+						"$id": "#root/orderItem/items/productOffering", 
+						"title": "Productoffering", 
+						"type": "object",
+						"required": [
+							"id",
+							"name"
+						],
+						"properties": {
+							"id": {
+								"$id": "#root/orderItem/items/productOffering/id", 
+								"title": "Id", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1001"
+								],
+								"pattern": "[^ ,null]"
+							},
+							"name": {
+								"$id": "#root/orderItem/items/productOffering/name", 
+								"title": "Name", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"TMF 25"
+								],
+								"pattern": "[^ ,null]"
+							}
+						}
+					}
+
+				}
+			}
+
+		},
+		"payment": {
+			"$id": "#root/payment", 
+			"title": "Payment", 
+			"type": "object",
+			"required": [
+				
+			],
+			"properties": {
+				"id": {
+					"$id": "#root/payment/id", 
+					"title": "Id", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"121"
+					],
+					"pattern": "^.*$"
+				},
+				"name": {
+					"$id": "#root/payment/name", 
+					"title": "Name", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Cash payment for GSM Voice Addon"
+					],
+					"pattern": "^.*$"
+				},
+				"type": {
+					"$id": "#root/payment/type", 
+					"title": "Type", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"CashPayment"
+					],
+					"pattern": "^.*$"
+				}
+			}
+		}
+
+	}
+}

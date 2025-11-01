@@ -1,0 +1,419 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1641918234.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "orderType",
+    "accountManagement"
+  ],
+  "properties": {
+    "orderType": {
+      "$id": "#root/orderType",
+      "title": "Ordertype",
+      "type": "string",
+      "default": "",
+      "examples": [
+        "TransferOfOwnership"
+      ],
+      "pattern": "TransferOfOwnership$"
+    },
+    "description": {
+      "$id": "#root/description",
+      "title": "Description",
+      "type": "string",
+      "default": "",
+      "examples": [
+        "Transfer Of Ownership Order"
+      ],
+      "pattern": "[^ ,null]"
+    },
+    "accountManagement": {
+      "$id": "#root/accountManagement",
+      "title": "Accountmanagement",
+      "type": "object",
+      "required": [
+        "accountId"
+      ],
+      "properties": {
+        "accountId": {
+          "$id": "#root/accountManagement/accountId",
+          "title": "Accountid",
+          "type": "string",
+          "default": "",
+          "examples": [
+            "6dbss3386"
+          ],
+          "pattern": "[^ ,null]"
+        }
+      }
+    },
+    "profile": {
+      "$id": "#root/profile",
+      "title": "Profile",
+      "type": "object",
+      "required": [
+        "birthDate",
+        "nationality",
+        "partyCharacteristic",
+        "contactMedium",
+        "account"
+      ],
+      "properties": {
+        "birthDate": {
+          "$id": "#root/profile/birthDate",
+          "title": "Birthdate",
+          "type": "string",
+          "default": "",
+          "examples": [
+            "18-04-1987"
+          ],
+          "pattern": "[^ ,null]"
+        },
+        "familyName": {
+          "$id": "#root/profile/familyName",
+          "title": "Familyname",
+          "type": "string",
+          "default": "",
+          "examples": [
+            "Dink"
+          ],
+          "pattern": "[^ ,null]"
+        },
+        "givenName": {
+          "$id": "#root/profile/givenName",
+          "title": "Givenname",
+          "type": "string",
+          "default": "",
+          "examples": [
+            "john"
+          ],
+          "pattern": "[^ ,null]"
+        },
+        "nationality": {
+          "$id": "#root/profile/nationality",
+          "title": "Nationality",
+          "type": "string",
+          "default": "",
+          "examples": [
+            "Portugese"
+          ],
+          "pattern": "[^ ,null]"
+        },
+        "title": {
+          "$id": "#root/profile/title",
+          "title": "Title",
+          "type": "string",
+          "default": "",
+          "examples": [
+            "Mr"
+          ],
+          "pattern": "[^ ,null]"
+        },
+        "partyCharacteristic": {
+          "$id": "#root/profile/partyCharacteristic",
+          "title": "Partycharacteristic",
+          "type": "array",
+          "default": [],
+          "items": {
+            "$id": "#root/profile/partyCharacteristic/items",
+            "title": "Items",
+            "type": "object",
+            "required": [
+              "name",
+              "valueType",
+              "value"
+            ],
+            "properties": {
+              "name": {
+                "$id": "#root/profile/partyCharacteristic/items/name",
+                "title": "Name",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "profileType"
+                ],
+                "pattern": "[^ ,null]"
+              },
+              "valueType": {
+                "$id": "#root/profile/partyCharacteristic/items/valueType",
+                "title": "Valuetype",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "string"
+                ],
+                "pattern": "[^ ,null]"
+              },
+              "value": {
+                "$id": "#root/profile/partyCharacteristic/items/value",
+                "title": "Value",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "0"
+                ],
+                "pattern": "[^ ,null]"
+              }
+            }
+          }
+        },
+        "languageAbility": {
+          "$id": "#root/profile/languageAbility",
+          "title": "Languageability",
+          "type": "array",
+          "default": [],
+          "items": {
+            "$id": "#root/profile/languageAbility/items",
+            "title": "Items",
+            "type": "object",
+            "required": [
+              "languageCode"
+            ],
+            "properties": {
+              "languageCode": {
+                "$id": "#root/profile/languageAbility/items/languageCode",
+                "title": "Languagecode",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "1"
+                ],
+                "pattern": "[^ ,null]"
+              }
+            }
+          }
+        },
+        "individualIdentification": {
+          "$id": "#root/profile/individualIdentification",
+          "title": "Individualidentification",
+          "type": "array",
+          "default": [],
+          "items": {
+            "$id": "#root/profile/individualIdentification/items",
+            "title": "Items",
+            "type": "object",
+            "required": [
+              "identificationId",
+              "identificationType",
+              "issuingAuthority",
+              "issuingDate",
+              "validFor"
+            ],
+            "properties": {
+              "attachment": {
+                "$id": "#root/profile/individualIdentification/items/attachment",
+                "title": "Attachment",
+                "type": "array",
+                "default": [],
+                "items": {
+                  "$id": "#root/profile/individualIdentification/items/attachment/items",
+                  "title": "Items",
+                  "type": "object",
+                  "required": [],
+                  "properties": {
+                    "content": {
+                      "$id": "#root/profile/individualIdentification/items/attachment/items/content",
+                      "title": "Content",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "pdf"
+                      ],
+                      "pattern": "[^ ,null]"
+                    },
+                    "description": {
+                      "$id": "#root/profile/individualIdentification/items/attachment/items/description",
+                      "title": "Description",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "passport pdf"
+                      ],
+                      "pattern": "[^ ,null]"
+                    },
+                    "mimeType": {
+                      "$id": "#root/profile/individualIdentification/items/attachment/items/mimeType",
+                      "title": "Mimetype",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "pdf"
+                      ],
+                      "pattern": "[^ ,null]"
+                    },
+                    "name": {
+                      "$id": "#root/profile/individualIdentification/items/attachment/items/name",
+                      "title": "Name",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "passport copy"
+                      ],
+                      "pattern": "[^ ,null]"
+                    },
+                    "url": {
+                      "$id": "#root/profile/individualIdentification/items/attachment/items/url",
+                      "title": "Url",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "wwww.docsshare.com/customer11/passport/passport.pdf"
+                      ],
+                      "pattern": "[^ ,null]"
+                    },
+                    "kycReferenceId": {
+                      "$id": "#root/profile/individualIdentification/items/attachment/items/kycReferenceId",
+                      "title": "Kycreferenceid",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "121232323213"
+                      ],
+                      "pattern": "[^ ,null]"
+                    }
+                  }
+                }
+              },
+              "identificationId": {
+                "$id": "#root/profile/individualIdentification/items/identificationId",
+                "title": "Identificationid",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "1321323213213"
+                ],
+                "pattern": "[^ ,null]"
+              },
+              "identificationType": {
+                "$id": "#root/profile/individualIdentification/items/identificationType",
+                "title": "Identificationtype",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "1"
+                ],
+                "pattern": "[^ ,null]"
+              },
+              "issuingAuthority": {
+                "$id": "#root/profile/individualIdentification/items/issuingAuthority",
+                "title": "Issuingauthority",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "ethiopian embassy"
+                ],
+                "pattern": "[^ ,null]"
+              },
+              "issuingDate": {
+                "$id": "#root/profile/individualIdentification/items/issuingDate",
+                "title": "Issuingdate",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "2021-11-09"
+                ],
+                "pattern": "[^ ,null]"
+              },
+              "validFor": {
+                "$id": "#root/profile/individualIdentification/items/validFor",
+                "title": "Validfor",
+                "type": "object",
+                "required": [],
+                "properties": {
+                  "endDateTime": {
+                    "$id": "#root/profile/individualIdentification/items/validFor/endDateTime",
+                    "title": "Enddatetime",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "2001-11-10T07:00:43.894Z"
+                    ],
+                    "pattern": "[^ ,null]"
+                  },
+                  "startDateTime": {
+                    "$id": "#root/profile/individualIdentification/items/validFor/startDateTime",
+                    "title": "Startdatetime",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "2026-11-09T07:00:43.894Z"
+                    ],
+                    "pattern": "[^ ,null]"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "contactMedium": {
+          "$id": "#root/profile/contactMedium",
+          "title": "Contactmedium",
+          "type": "array",
+          "default": [],
+          "items": {
+            "$id": "#root/profile/contactMedium/items",
+            "title": "Items",
+            "type": "object",
+            "required": [
+              "mediumType",
+              "characteristic"
+            ],
+            "properties": {
+              "preferred": {
+                "$id": "#root/profile/contactMedium/items/preferred",
+                "title": "Preferred",
+                "type": "boolean",
+                "examples": [
+                  false
+                ],
+                "default": true
+              },
+              "mediumType": {
+                "$id": "#root/profile/contactMedium/items/mediumType",
+                "title": "Mediumtype",
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "telephoneNumber"
+                ],
+                "pattern": "[^ ,null]"
+              },
+              "characteristic": {
+                "$id": "#root/profile/contactMedium/items/characteristic",
+                "title": "Characteristic",
+                "type": "object",
+                "required": [
+                  "contactType"
+                ],
+                "properties": {
+                  "phoneNumber": {
+                    "$id": "#root/profile/contactMedium/items/characteristic/phoneNumber",
+                    "title": "Phonenumber",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "9381231283213"
+                    ],
+                    "pattern": "[^ ,null]"
+                  },
+                  "contactType": {
+                    "$id": "#root/profile/contactMedium/items/characteristic/contactType",
+                    "title": "Contacttype",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "smsNumber"
+                    ],
+                    "pattern": "[^ ,null]"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

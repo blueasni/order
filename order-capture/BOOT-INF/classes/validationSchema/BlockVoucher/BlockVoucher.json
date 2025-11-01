@@ -1,0 +1,94 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1638335794.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		"orderType",
+		"voucher"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"BlockVoucher"
+			],
+			"pattern": "BlockVoucher$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate",
+			"title": "Requestedcompletiondate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-12-01T04:30:22.888Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate",
+			"title": "Requestedstartdate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-12-01T04:30:22.888Z"
+			],
+			"pattern": "^.*$"
+		},
+		"voucher": {
+			"$id": "#root/voucher",
+			"title": "Voucher",
+			"type": "object",
+			"required": [
+				"serviceId",
+				"voucherNumber"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/voucher/serviceId",
+					"title": "Serviceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"9654523977"
+					],
+					"pattern": "[^,null]"
+				},
+				"voucherNumber": {
+					"$id": "#root/voucher/voucherNumber",
+					"title": "Vouchernumber",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"9654523977323232"
+					],
+					"pattern": "[^,null]"
+				}
+			}
+		}
+	}
+}

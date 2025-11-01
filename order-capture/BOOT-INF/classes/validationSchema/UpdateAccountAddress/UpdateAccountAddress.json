@@ -1,0 +1,253 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#", 
+	"$id": "https://example.com/object1636569687.json", 
+	"title": "Root", 
+	"type": "object",
+	"required": [
+		"orderType",
+		"address"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType", 
+			"title": "Ordertype", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"UpdateAccountAddress"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"description": {
+			"$id": "#root/description", 
+			"title": "Description", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"externalId": {
+			"$id": "#root/externalId", 
+			"title": "Externalid", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate", 
+			"title": "Requestedcompletiondate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-10T06:11:39.775Z"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate", 
+			"title": "Requestedstartdate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-11-10T06:11:39.775Z"
+			],
+			"pattern": "[^ ,null]"
+		},
+		"address": {
+			"$id": "#root/address", 
+			"title": "Address", 
+			"type": "array",
+			"default": [],
+			"items":{
+				"$id": "#root/address/items", 
+				"title": "Items", 
+				"type": "object",
+				"required": [
+					"subscriberId",
+					"addressId"
+				],
+				"properties": {
+					"subscriberId": {
+						"$id": "#root/address/items/subscriberId", 
+						"title": "Subscriberid", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"6dbss1593"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addressType": {
+						"$id": "#root/address/items/addressType", 
+						"title": "Addresstype", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"1"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine1": {
+						"$id": "#root/address/items/addrLine1", 
+						"title": "Addrline1", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"house no 268"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine2": {
+						"$id": "#root/address/items/addrLine2", 
+						"title": "Addrline2", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"1000 ADDIS HAWA"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine3": {
+						"$id": "#root/address/items/addrLine3", 
+						"title": "Addrline3", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"Kebele 1, 1302/29"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine4": {
+						"$id": "#root/address/items/addrLine4", 
+						"title": "Addrline4", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"Addis Ababa"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine5": {
+						"$id": "#root/address/items/addrLine5", 
+						"title": "Addrline5", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"Addis Ababa"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine6": {
+						"$id": "#root/address/items/addrLine6", 
+						"title": "Addrline6", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"Shoa"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine7": {
+						"$id": "#root/address/items/addrLine7", 
+						"title": "Addrline7", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"Achefer"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine8": {
+						"$id": "#root/address/items/addrLine8", 
+						"title": "Addrline8", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"1000"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine9": {
+						"$id": "#root/address/items/addrLine9", 
+						"title": "Addrline9", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"P.O. Box 1519"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine10": {
+						"$id": "#root/address/items/addrLine10", 
+						"title": "Addrline10", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"8.9806"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addrLine11": {
+						"$id": "#root/address/items/addrLine11", 
+						"title": "Addrline11", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"38.7578"
+						],
+						"pattern": "[^ ,null]"
+					},
+					"addressId": {
+						"$id": "#root/address/items/addressId", 
+						"title": "Addressid", 
+						"type": "string",
+						"default": "",
+						"examples": [
+							"1950"
+						],
+						"pattern": "[^ ,null]"
+					}
+				}
+			}
+
+		},
+		"authentication": {
+			"$id": "#root/authentication", 
+			"title": "Authentication", 
+			"type": "object",
+			"required": [
+				"authType",
+				"authdId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType", 
+					"title": "Authtype", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "[^ ,null]"
+				},
+				"authdId": {
+					"$id": "#root/authentication/authdId", 
+					"title": "Authdid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "[^ ,null]"
+				}
+			}
+		}
+
+	}
+}

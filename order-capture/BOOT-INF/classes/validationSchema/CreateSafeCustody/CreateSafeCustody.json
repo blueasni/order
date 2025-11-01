@@ -1,0 +1,526 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://example.com/object1641294575.json",
+	"title": "Root",
+	"type": "object",
+	"required": [
+		"orderType",
+		"serviceManagement"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType",
+			"title": "Ordertype",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"CreateSafeCustody"
+			],
+			"pattern": "CreateSafeCustody$"
+		},
+		"description": {
+			"$id": "#root/description",
+			"title": "Description",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId",
+			"title": "Externalid",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"authentication": {
+			"$id": "#root/authentication",
+			"title": "Authentication",
+			"type": "object",
+			"required": [
+				"authType",
+				"authId"
+			],
+			"properties": {
+				"authType": {
+					"$id": "#root/authentication/authType",
+					"title": "Authtype",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"Biometric"
+					],
+					"pattern": "^.*$"
+				},
+				"authId": {
+					"$id": "#root/authentication/authId",
+					"title": "Authid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1131312"
+					],
+					"pattern": "^.*$"
+				}
+			}
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate",
+			"title": "Requestedcompletiondate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2022-01-04T05:53:43.573Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate",
+			"title": "Requestedstartdate",
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2022-01-04T05:53:43.573Z"
+			],
+			"pattern": "^.*$"
+		},
+		"serviceManagement": {
+			"$id": "#root/serviceManagement",
+			"title": "Servicemanagement",
+			"type": "object",
+			"required": [
+				"serviceId",
+				"safeCustody"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/serviceManagement/serviceId",
+					"title": "Serviceid",
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1006108205"
+					],
+					"pattern": "[^,null]"
+				},
+				"safeCustody": {
+					"$id": "#root/serviceManagement/safeCustody",
+					"title": "Safecustody",
+					"type": "object",
+					"required": [
+						"suspensionChargeApply",
+						"startDate",
+						"endDate"
+					],
+					"properties": {
+						"suspensionChargeApply": {
+							"$id": "#root/serviceManagement/safeCustody/suspensionChargeApply",
+							"title": "Suspensionchargeapply",
+							"type": "string",
+							"default": "",
+							"examples": [
+								"1"
+							],
+							"pattern": "[^,null]"
+						},
+						"startDate": {
+							"$id": "#root/serviceManagement/safeCustody/startDate",
+							"title": "Startdate",
+							"type": "string",
+							"default": "",
+							"examples": [
+								"2022-01-04T05:53:43.573Z"
+							],
+							"pattern": "[^,null]"
+						},
+						"endDate": {
+							"$id": "#root/serviceManagement/safeCustody/endDate",
+							"title": "Enddate",
+							"type": "string",
+							"default": "",
+							"examples": [
+								"2022-01-04T05:53:43.573Z"
+							],
+							"pattern": "[^,null]"
+						},
+						"noOfCycle": {
+							"$id": "#root/serviceManagement/safeCustody/noOfCycle",
+							"title": "Noofcycle",
+							"type": "string",
+							"default": "",
+							"examples": [
+								"2"
+							],
+							"pattern": "^.*$"
+						},
+						"discountAmount": {
+							"$id": "#root/serviceManagement/safeCustody/discountAmount",
+							"title": "Discountamount",
+							"type": "string",
+							"default": "",
+							"examples": [
+								"100"
+							],
+							"pattern": "^.*$"
+						},
+						"subscriptions": {
+							"$id": "#root/serviceManagement/safeCustody/subscriptions",
+							"title": "Subscriptions",
+							"type": "array",
+							"default": [],
+							"items": {
+								"$id": "#root/serviceManagement/safeCustody/subscriptions/items",
+								"title": "Items",
+								"type": "object",
+								"required": [],
+								"properties": {
+									"charges": {
+										"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges",
+										"title": "Charges",
+										"type": "array",
+										"default": [],
+										"items": {
+											"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items",
+											"title": "Items",
+											"type": "object",
+											"required": [],
+											"properties": {
+												"amount": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/amount",
+													"title": "Amount",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeCategory": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeCategory",
+													"title": "Chargecategory",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeDesc": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeDesc",
+													"title": "Chargedesc",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeEndDate": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeEndDate",
+													"title": "Chargeenddate",
+													"type": "string",
+													"default": "",
+													"examples": [
+														""
+													],
+													"pattern": "^.*$"
+												},
+												"chargeFactor": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeFactor",
+													"title": "Chargefactor",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeFrequency": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeFrequency",
+													"title": "Chargefrequency",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeGlCode": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeGlCode",
+													"title": "Chargeglcode",
+													"type": "integer",
+													"examples": [
+														0
+													],
+													"default": 0
+												},
+												"chargeNameOl": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeNameOl",
+													"title": "Chargenameol",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeRecurranceType": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeRecurranceType",
+													"title": "Chargerecurrancetype",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeStartDate": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeStartDate",
+													"title": "Chargestartdate",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"2021-10-06T14:00:11.703Z"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeTax": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeTax",
+													"title": "Chargetax",
+													"type": "integer",
+													"examples": [
+														0
+													],
+													"default": 0
+												},
+												"chargeType": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeType",
+													"title": "Chargetype",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeValidity": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeValidity",
+													"title": "Chargevalidity",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												},
+												"chargeVersion": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/chargeVersion",
+													"title": "Chargeversion",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"discountDescription": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/discountDescription",
+													"title": "Discountdescription",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												},
+												"discountLevel": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/discountLevel",
+													"title": "Discountlevel",
+													"type": "integer",
+													"examples": [
+														0
+													],
+													"default": 0
+												},
+												"discountName": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/discountName",
+													"title": "Discountname",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												},
+												"discountType": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/discountType",
+													"title": "Discounttype",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												},
+												"discountValue": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/discountValue",
+													"title": "Discountvalue",
+													"type": "integer",
+													"examples": [
+														0
+													],
+													"default": 0
+												},
+												"isProrata": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/isProrata",
+													"title": "Isprorata",
+													"type": "integer",
+													"examples": [
+														1
+													],
+													"default": 0
+												},
+												"nextChargeDate": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/nextChargeDate",
+													"title": "Nextchargedate",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"2021-10-06T13:52:11.425Z"
+													],
+													"pattern": "^.*$"
+												},
+												"noOfCycles": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/noOfCycles",
+													"title": "Noofcycles",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"overridden": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/overridden",
+													"title": "Overridden",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"overridenCharge": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/overridenCharge",
+													"title": "Overridencharge",
+													"type": "integer",
+													"examples": [
+														0
+													],
+													"default": 0
+												},
+												"overridenCycle": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/overridenCycle",
+													"title": "Overridencycle",
+													"type": "integer",
+													"examples": [
+														0
+													],
+													"default": 0
+												},
+												"overridenKey": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/overridenKey",
+													"title": "Overridenkey",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												},
+												"overridenType": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/overridenType",
+													"title": "Overridentype",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												},
+												"prorationFlag": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/prorationFlag",
+													"title": "Prorationflag",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0000"
+													],
+													"pattern": "^.*$"
+												},
+												"quantity": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/quantity",
+													"title": "Quantity",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"1"
+													],
+													"pattern": "^.*$"
+												},
+												"status": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/status",
+													"title": "Status",
+													"type": "integer",
+													"examples": [
+														0
+													],
+													"default": 0
+												},
+												"thresholdLevel": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/thresholdLevel",
+													"title": "Thresholdlevel",
+													"type": "integer",
+													"examples": [
+														0
+													],
+													"default": 0
+												},
+												"upcChargeId": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/upcChargeId",
+													"title": "Upcchargeid",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"0"
+													],
+													"pattern": "^.*$"
+												},
+												"upcChargeName": {
+													"$id": "#root/serviceManagement/safeCustody/subscriptions/items/charges/items/upcChargeName",
+													"title": "Upcchargename",
+													"type": "string",
+													"default": "",
+													"examples": [
+														"string"
+													],
+													"pattern": "^.*$"
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

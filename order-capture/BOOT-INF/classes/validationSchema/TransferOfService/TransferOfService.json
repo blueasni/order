@@ -1,0 +1,1435 @@
+{
+	"definitions": {},
+	"$schema": "http://json-schema.org/draft-07/schema#", 
+	"$id": "https://example.com/object1640192756.json", 
+	"title": "Root", 
+	"type": "object",
+	"required": [
+		"orderType",
+		"serviceManagement"
+	],
+	"properties": {
+		"orderType": {
+			"$id": "#root/orderType", 
+			"title": "Ordertype", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"TransferOfService"
+			],
+			"pattern": "TransferOfService$"
+		},
+		"description": {
+			"$id": "#root/description", 
+			"title": "Description", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"Product Order illustration sample"
+			],
+			"pattern": "^.*$"
+		},
+		"externalId": {
+			"$id": "#root/externalId", 
+			"title": "Externalid", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"PO-456"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedCompletionDate": {
+			"$id": "#root/requestedCompletionDate", 
+			"title": "Requestedcompletiondate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-12-22T17:02:28.968Z"
+			],
+			"pattern": "^.*$"
+		},
+		"requestedStartDate": {
+			"$id": "#root/requestedStartDate", 
+			"title": "Requestedstartdate", 
+			"type": "string",
+			"default": "",
+			"examples": [
+				"2021-12-22T17:02:28.968Z"
+			],
+			"pattern": "^.*$"
+		},
+		"serviceManagement": {
+			"$id": "#root/serviceManagement", 
+			"title": "Servicemanagement", 
+			"type": "object",
+			"required": [
+				"serviceId"
+			],
+			"properties": {
+				"serviceId": {
+					"$id": "#root/serviceManagement/serviceId", 
+					"title": "Serviceid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"9876543212"
+					],
+					"pattern": "^.*$"
+				},
+				"destinationProfileId": {
+					"$id": "#root/serviceManagement/destinationProfileId", 
+					"title": "Destinationprofileid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"100633"
+					],
+					"pattern": "^.*$"
+				},
+				"destinationAccountId": {
+					"$id": "#root/serviceManagement/destinationAccountId", 
+					"title": "Destinationaccountid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"50098"
+					],
+					"pattern": "^.*$"
+				},
+				"depositTransfer": {
+					"$id": "#root/serviceManagement/depositTransfer", 
+					"title": "Deposittransfer", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"0"
+					],
+					"pattern": "^.*$"
+				},
+				"osCreditBalTransfer": {
+					"$id": "#root/serviceManagement/osCreditBalTransfer", 
+					"title": "Oscreditbaltransfer", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"0"
+					],
+					"pattern": "^.*$"
+				}
+			}
+		}
+,
+		"profile": {
+			"$id": "#root/profile", 
+			"title": "Profile", 
+			"type": "object",
+			"required": [
+				"birthDate",
+				"familyName",
+				"givenName",
+				"middleName",
+				"nationality",
+				"title",
+				"individualIdentification",
+				"contactMedium"
+			],
+			"properties": {
+				"birthDate": {
+					"$id": "#root/profile/birthDate", 
+					"title": "Birthdate", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"10-11-1990"
+					],
+					"pattern": "^.*$"
+				},
+				"familyName": {
+					"$id": "#root/profile/familyName", 
+					"title": "Familyname", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"string"
+					],
+					"pattern": "^.*$"
+				},
+				"givenName": {
+					"$id": "#root/profile/givenName", 
+					"title": "Givenname", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"string"
+					],
+					"pattern": "^.*$"
+				},
+				"middleName": {
+					"$id": "#root/profile/middleName", 
+					"title": "Middlename", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"string"
+					],
+					"pattern": "^.*$"
+				},
+				"nationality": {
+					"$id": "#root/profile/nationality", 
+					"title": "Nationality", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1"
+					],
+					"pattern": "^.*$"
+				},
+				"title": {
+					"$id": "#root/profile/title", 
+					"title": "Title", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1"
+					],
+					"pattern": "^.*$"
+				},
+				"attachments": {
+					"$id": "#root/profile/attachments", 
+					"title": "Attachments", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/attachments/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"description",
+							"name",
+							"kycReferenceId"
+						],
+						"properties": {
+							"content": {
+								"$id": "#root/profile/attachments/items/content", 
+								"title": "Content", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"description": {
+								"$id": "#root/profile/attachments/items/description", 
+								"title": "Description", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"id": {
+								"$id": "#root/profile/attachments/items/id", 
+								"title": "Id", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"mimeType": {
+								"$id": "#root/profile/attachments/items/mimeType", 
+								"title": "Mimetype", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"name": {
+								"$id": "#root/profile/attachments/items/name", 
+								"title": "Name", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"url": {
+								"$id": "#root/profile/attachments/items/url", 
+								"title": "Url", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"kycReferenceId": {
+								"$id": "#root/profile/attachments/items/kycReferenceId", 
+								"title": "Kycreferenceid", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+
+				},
+				"partyCharacteristic": {
+					"$id": "#root/profile/partyCharacteristic", 
+					"title": "Partycharacteristic", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/partyCharacteristic/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"name",
+							"valueType",
+							"value"
+						],
+						"properties": {
+							"name": {
+								"$id": "#root/profile/partyCharacteristic/items/name", 
+								"title": "Name", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"profileType"
+								],
+								"pattern": "^.*$"
+							},
+							"valueType": {
+								"$id": "#root/profile/partyCharacteristic/items/valueType", 
+								"title": "Valuetype", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"value": {
+								"$id": "#root/profile/partyCharacteristic/items/value", 
+								"title": "Value", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"0"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+
+				},
+				"languageAbility": {
+					"$id": "#root/profile/languageAbility", 
+					"title": "Languageability", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/languageAbility/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"languageCode"
+						],
+						"properties": {
+							"languageCode": {
+								"$id": "#root/profile/languageAbility/items/languageCode", 
+								"title": "Languagecode", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+
+				},
+				"individualIdentification": {
+					"$id": "#root/profile/individualIdentification", 
+					"title": "Individualidentification", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/individualIdentification/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"identificationId",
+							"identificationType",
+							"issuingAuthority",
+							"issuingDate",
+							"validFor"
+						],
+						"properties": {
+							"attachment": {
+								"$id": "#root/profile/individualIdentification/items/attachment", 
+								"title": "Attachment", 
+								"type": "array",
+								"default": [],
+								"items":{
+									"$id": "#root/profile/individualIdentification/items/attachment/items", 
+									"title": "Items", 
+									"type": "object",
+									"required": [
+										"description",
+										"name",
+										"kycReferenceId"
+									],
+									"properties": {
+										"content": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/content", 
+											"title": "Content", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"string"
+											],
+											"pattern": "^.*$"
+										},
+										"description": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/description", 
+											"title": "Description", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"string"
+											],
+											"pattern": "^.*$"
+										},
+										"id": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/id", 
+											"title": "Id", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"string"
+											],
+											"pattern": "^.*$"
+										},
+										"mimeType": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/mimeType", 
+											"title": "Mimetype", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"string"
+											],
+											"pattern": "^.*$"
+										},
+										"name": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/name", 
+											"title": "Name", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"string"
+											],
+											"pattern": "^.*$"
+										},
+										"url": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/url", 
+											"title": "Url", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"string"
+											],
+											"pattern": "^.*$"
+										},
+										"kycReferenceId": {
+											"$id": "#root/profile/individualIdentification/items/attachment/items/kycReferenceId", 
+											"title": "Kycreferenceid", 
+											"type": "string",
+											"default": "",
+											"examples": [
+												"string"
+											],
+											"pattern": "^.*$"
+										}
+									}
+								}
+
+							},
+							"id": {
+								"$id": "#root/profile/individualIdentification/items/id", 
+								"title": "Id", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"identificationId": {
+								"$id": "#root/profile/individualIdentification/items/identificationId", 
+								"title": "Identificationid", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"identificationType": {
+								"$id": "#root/profile/individualIdentification/items/identificationType", 
+								"title": "Identificationtype", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"102"
+								],
+								"pattern": "^.*$"
+							},
+							"issuingAuthority": {
+								"$id": "#root/profile/individualIdentification/items/issuingAuthority", 
+								"title": "Issuingauthority", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"issuingDate": {
+								"$id": "#root/profile/individualIdentification/items/issuingDate", 
+								"title": "Issuingdate", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"2021-12-22"
+								],
+								"pattern": "^.*$"
+							},
+							"modifyUser": {
+								"$id": "#root/profile/individualIdentification/items/modifyUser", 
+								"title": "Modifyuser", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"string"
+								],
+								"pattern": "^.*$"
+							},
+							"modifyDate": {
+								"$id": "#root/profile/individualIdentification/items/modifyDate", 
+								"title": "Modifydate", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"2021-12-22T17:02:28.968Z"
+								],
+								"pattern": "^.*$"
+							},
+							"validFor": {
+								"$id": "#root/profile/individualIdentification/items/validFor", 
+								"title": "Validfor", 
+								"type": "object",
+								"required": [
+									"endDateTime",
+									"startDateTime"
+								],
+								"properties": {
+									"endDateTime": {
+										"$id": "#root/profile/individualIdentification/items/validFor/endDateTime", 
+										"title": "Enddatetime", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"2021-12-22T17:02:28.968Z"
+										],
+										"pattern": "^.*$"
+									},
+									"startDateTime": {
+										"$id": "#root/profile/individualIdentification/items/validFor/startDateTime", 
+										"title": "Startdatetime", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"2021-12-22T17:02:28.968Z"
+										],
+										"pattern": "^.*$"
+									}
+								}
+							}
+
+						}
+					}
+
+				},
+				"contactMedium": {
+					"$id": "#root/profile/contactMedium", 
+					"title": "Contactmedium", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/profile/contactMedium/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"characteristic",
+							"mediumType"
+						],
+						"properties": {
+							"characteristic": {
+								"$id": "#root/profile/contactMedium/items/characteristic", 
+								"title": "Characteristic", 
+								"type": "object",
+								"required": [
+									"contactType"
+								],
+								"properties": {
+									"contactType": {
+										"$id": "#root/profile/contactMedium/items/characteristic/contactType", 
+										"title": "Contacttype", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"smsNumber"
+										],
+										"pattern": "^.*$"
+									},
+									"phoneNumber": {
+										"$id": "#root/profile/contactMedium/items/characteristic/phoneNumber", 
+										"title": "Phonenumber", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"1234567890"
+										],
+										"pattern": "^.*$"
+									}
+								}
+							}
+,
+							"mediumType": {
+								"$id": "#root/profile/contactMedium/items/mediumType", 
+								"title": "Mediumtype", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"telephoneNumber"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+
+				},
+				"account": {
+					"$id": "#root/profile/account", 
+					"title": "Account", 
+					"type": "object",
+					"required": [
+						"chargingPattern",
+						"name",
+						"title"
+					],
+					"properties": {
+						"billcycleId": {
+							"$id": "#root/profile/account/billcycleId", 
+							"title": "Billcycleid", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"1"
+							],
+							"pattern": "^.*$"
+						},
+						"keyAccountManager": {
+							"$id": "#root/profile/account/keyAccountManager", 
+							"title": "Keyaccountmanager", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"billingOnHold": {
+							"$id": "#root/profile/account/billingOnHold", 
+							"title": "Billingonhold", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"chargingPattern": {
+							"$id": "#root/profile/account/chargingPattern", 
+							"title": "Chargingpattern", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"dispatchMode": {
+							"$id": "#root/profile/account/dispatchMode", 
+							"title": "Dispatchmode", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"dunningExclusion": {
+							"$id": "#root/profile/account/dunningExclusion", 
+							"title": "Dunningexclusion", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"emailNotificationAllowed": {
+							"$id": "#root/profile/account/emailNotificationAllowed", 
+							"title": "Emailnotificationallowed", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"smsNotificationAllowed": {
+							"$id": "#root/profile/account/smsNotificationAllowed", 
+							"title": "Smsnotificationallowed", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"taxApplicable": {
+							"$id": "#root/profile/account/taxApplicable", 
+							"title": "Taxapplicable", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"entityId": {
+							"$id": "#root/profile/account/entityId", 
+							"title": "Entityid", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"200"
+							],
+							"pattern": "^.*$"
+						},
+						"itemizedbillRequired": {
+							"$id": "#root/profile/account/itemizedbillRequired", 
+							"title": "Itemizedbillrequired", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"autoDebit": {
+							"$id": "#root/profile/account/autoDebit", 
+							"title": "Autodebit", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"bankAccountNo": {
+							"$id": "#root/profile/account/bankAccountNo", 
+							"title": "Bankaccountno", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"113124234234"
+							],
+							"pattern": "^.*$"
+						},
+						"bankID": {
+							"$id": "#root/profile/account/bankID", 
+							"title": "Bankid", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"1221"
+							],
+							"pattern": "^.*$"
+						},
+						"bankAccountName": {
+							"$id": "#root/profile/account/bankAccountName", 
+							"title": "Bankaccountname", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"abc"
+							],
+							"pattern": "^.*$"
+						},
+						"bankAccountType": {
+							"$id": "#root/profile/account/bankAccountType", 
+							"title": "Bankaccounttype", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"Current"
+							],
+							"pattern": "^.*$"
+						},
+						"branchName": {
+							"$id": "#root/profile/account/branchName", 
+							"title": "Branchname", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"south branch"
+							],
+							"pattern": "^.*$"
+						},
+						"languageId": {
+							"$id": "#root/profile/account/languageId", 
+							"title": "Languageid", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"1"
+							],
+							"pattern": "^.*$"
+						},
+						"excelFileFlag": {
+							"$id": "#root/profile/account/excelFileFlag", 
+							"title": "Excelfileflag", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"name": {
+							"$id": "#root/profile/account/name", 
+							"title": "Name", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"test account"
+							],
+							"pattern": "^.*$"
+						},
+						"remarks": {
+							"$id": "#root/profile/account/remarks", 
+							"title": "Remarks", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"string"
+							],
+							"pattern": "^.*$"
+						},
+						"riskcategoryId": {
+							"$id": "#root/profile/account/riskcategoryId", 
+							"title": "Riskcategoryid", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"status": {
+							"$id": "#root/profile/account/status", 
+							"title": "Status", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								""
+							],
+							"pattern": "^.*$"
+						},
+						"taxCode": {
+							"$id": "#root/profile/account/taxCode", 
+							"title": "Taxcode", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"0"
+							],
+							"pattern": "^.*$"
+						},
+						"taxExemptionCode": {
+							"$id": "#root/profile/account/taxExemptionCode", 
+							"title": "Taxexemptioncode", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"0"
+							],
+							"pattern": "^.*$"
+						},
+						"title": {
+							"$id": "#root/profile/account/title", 
+							"title": "Title", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"string"
+							],
+							"pattern": "^.*$"
+						},
+						"unicodeName": {
+							"$id": "#root/profile/account/unicodeName", 
+							"title": "Unicodename", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"string"
+							],
+							"pattern": "^.*$"
+						},
+						"majorSicCode": {
+							"$id": "#root/profile/account/majorSicCode", 
+							"title": "Majorsiccode", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"1"
+							],
+							"pattern": "^.*$"
+						},
+						"sicCode": {
+							"$id": "#root/profile/account/sicCode", 
+							"title": "Siccode", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"1"
+							],
+							"pattern": "^.*$"
+						},
+						"dunningId": {
+							"$id": "#root/profile/account/dunningId", 
+							"title": "Dunningid", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"0"
+							],
+							"pattern": "^.*$"
+						},
+						"creditLimit": {
+							"$id": "#root/profile/account/creditLimit", 
+							"title": "Creditlimit", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"10"
+							],
+							"pattern": "^.*$"
+						},
+						"contactEmailId": {
+							"$id": "#root/profile/account/contactEmailId", 
+							"title": "Contactemailid", 
+							"type": "string",
+							"default": "",
+							"examples": [
+								"someone@examplemail.com"
+							],
+							"pattern": "^.*$"
+						},
+						"contacts": {
+							"$id": "#root/profile/account/contacts", 
+							"title": "Contacts", 
+							"type": "array",
+							"default": [],
+							"items":{
+								"$id": "#root/profile/account/contacts/items", 
+								"title": "Items", 
+								"type": "object",
+								"required": [
+									"contactId",
+									"status"
+								],
+								"properties": {
+									"contactId": {
+										"$id": "#root/profile/account/contacts/items/contactId", 
+										"title": "Contactid", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"1"
+										],
+										"pattern": "^.*$"
+									},
+									"contactType": {
+										"$id": "#root/profile/account/contacts/items/contactType", 
+										"title": "Contacttype", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"1"
+										],
+										"pattern": "^.*$"
+									},
+									"status": {
+										"$id": "#root/profile/account/contacts/items/status", 
+										"title": "Status", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"A"
+										],
+										"pattern": "^.*$"
+									}
+								}
+							}
+
+						},
+						"contactMedium": {
+							"$id": "#root/profile/account/contactMedium", 
+							"title": "Contactmedium", 
+							"type": "array",
+							"default": [],
+							"items":{
+								"$id": "#root/profile/account/contactMedium/items", 
+								"title": "Items", 
+								"type": "object",
+								"required": [
+									"mediumType",
+									"characteristic"
+								],
+								"properties": {
+									"mediumType": {
+										"$id": "#root/profile/account/contactMedium/items/mediumType", 
+										"title": "Mediumtype", 
+										"type": "string",
+										"default": "",
+										"examples": [
+											"address"
+										],
+										"pattern": "^.*$"
+									},
+									"characteristic": {
+										"$id": "#root/profile/account/contactMedium/items/characteristic", 
+										"title": "Characteristic", 
+										"type": "object",
+										"required": [
+											"contactType",
+											"addrLine1",
+											"addrLine2",
+											"addrLine3",
+											"addrLine4",
+											"addrLine5",
+											"addrLine6",
+											"addrLine7",
+											"addrLine8",
+											"addrLine9",
+											"addrLine10",
+											"addrLine11"
+										],
+										"properties": {
+											"contactType": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/contactType", 
+												"title": "Contacttype", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"billingAddress"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine1": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine1", 
+												"title": "Addrline1", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"house no 268"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine2": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine2", 
+												"title": "Addrline2", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"1000 ADDIS ABABA"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine3": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine3", 
+												"title": "Addrline3", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Kebele 1, 1302/29"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine4": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine4", 
+												"title": "Addrline4", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Addis Ababa"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine5": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine5", 
+												"title": "Addrline5", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Addis Ababa"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine6": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine6", 
+												"title": "Addrline6", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Shoa"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine7": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine7", 
+												"title": "Addrline7", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"Achefer"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine8": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine8", 
+												"title": "Addrline8", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"1000"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine9": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine9", 
+												"title": "Addrline9", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"P.O. Box 1519"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine10": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine10", 
+												"title": "Addrline10", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"8.9806"
+												],
+												"pattern": "^.*$"
+											},
+											"addrLine11": {
+												"$id": "#root/profile/account/contactMedium/items/characteristic/addrLine11", 
+												"title": "Addrline11", 
+												"type": "string",
+												"default": "",
+												"examples": [
+													"38.7578"
+												],
+												"pattern": "^.*$"
+											}
+										}
+									}
+
+								}
+							}
+
+						}
+					}
+				}
+
+			}
+		}
+,
+		"payment": {
+			"$id": "#root/payment", 
+			"title": "Payment", 
+			"type": "object",
+			"required": [
+				"amount",
+				"totalAmount",
+				"collectionSourceType",
+				"collectionId",
+				"comment",
+				"currencyCode",
+				"transactionId",
+				"paymentDetail"
+			],
+			"properties": {
+				"accounId": {
+					"$id": "#root/payment/accounId", 
+					"title": "Accounid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"35435435"
+					],
+					"pattern": "^.*$"
+				},
+				"upfrontPayment": {
+					"$id": "#root/payment/upfrontPayment", 
+					"title": "Upfrontpayment", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"true"
+					],
+					"pattern": "^.*$"
+				},
+				"isPaymentCollected": {
+					"$id": "#root/payment/isPaymentCollected", 
+					"title": "Ispaymentcollected", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"true"
+					],
+					"pattern": "^.*$"
+				},
+				"amount": {
+					"$id": "#root/payment/amount", 
+					"title": "Amount", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"60.0"
+					],
+					"pattern": "^.*$"
+				},
+				"totalAmount": {
+					"$id": "#root/payment/totalAmount", 
+					"title": "Totalamount", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"60.0"
+					],
+					"pattern": "^.*$"
+				},
+				"collectionSourceType": {
+					"$id": "#root/payment/collectionSourceType", 
+					"title": "Collectionsourcetype", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"NORMAL"
+					],
+					"pattern": "^.*$"
+				},
+				"collectionId": {
+					"$id": "#root/payment/collectionId", 
+					"title": "Collectionid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"12"
+					],
+					"pattern": "^.*$"
+				},
+				"comment": {
+					"$id": "#root/payment/comment", 
+					"title": "Comment", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"order payment"
+					],
+					"pattern": "^.*$"
+				},
+				"currencyCode": {
+					"$id": "#root/payment/currencyCode", 
+					"title": "Currencycode", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"USD"
+					],
+					"pattern": "^.*$"
+				},
+				"invoiceIds": {
+					"$id": "#root/payment/invoiceIds", 
+					"title": "Invoiceids", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"1001"
+					],
+					"pattern": "^.*$"
+				},
+				"invoiceAmounts": {
+					"$id": "#root/payment/invoiceAmounts", 
+					"title": "Invoiceamounts", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"11"
+					],
+					"pattern": "^.*$"
+				},
+				"collectionDate": {
+					"$id": "#root/payment/collectionDate", 
+					"title": "Collectiondate", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"2021-12-22T17:02:28.968Z"
+					],
+					"pattern": "^.*$"
+				},
+				"transactionId": {
+					"$id": "#root/payment/transactionId", 
+					"title": "Transactionid", 
+					"type": "string",
+					"default": "",
+					"examples": [
+						"13213234234"
+					],
+					"pattern": "^.*$"
+				},
+				"paymentDetail": {
+					"$id": "#root/payment/paymentDetail", 
+					"title": "Paymentdetail", 
+					"type": "array",
+					"default": [],
+					"items":{
+						"$id": "#root/payment/paymentDetail/items", 
+						"title": "Items", 
+						"type": "object",
+						"required": [
+							"paymentMode",
+							"amountPaid"
+						],
+						"properties": {
+							"paymentMode": {
+								"$id": "#root/payment/paymentDetail/items/paymentMode", 
+								"title": "Paymentmode", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1"
+								],
+								"pattern": "^.*$"
+							},
+							"referenceExternalId": {
+								"$id": "#root/payment/paymentDetail/items/referenceExternalId", 
+								"title": "Referenceexternalid", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"4604"
+								],
+								"pattern": "^.*$"
+							},
+							"amountPaid": {
+								"$id": "#root/payment/paymentDetail/items/amountPaid", 
+								"title": "Amountpaid", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"11.0"
+								],
+								"pattern": "^.*$"
+							},
+							"cardNumber": {
+								"$id": "#root/payment/paymentDetail/items/cardNumber", 
+								"title": "Cardnumber", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"4453"
+								],
+								"pattern": "^.*$"
+							},
+							"chequeNo": {
+								"$id": "#root/payment/paymentDetail/items/chequeNo", 
+								"title": "Chequeno", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"1321323232"
+								],
+								"pattern": "^.*$"
+							},
+							"ddNo": {
+								"$id": "#root/payment/paymentDetail/items/ddNo", 
+								"title": "Ddno", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"232324343434"
+								],
+								"pattern": "^.*$"
+							},
+							"chequeDate": {
+								"$id": "#root/payment/paymentDetail/items/chequeDate", 
+								"title": "Chequedate", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"2021-12-22T17:02:28.968Z"
+								],
+								"pattern": "^.*$"
+							},
+							"certificateNumber": {
+								"$id": "#root/payment/paymentDetail/items/certificateNumber", 
+								"title": "Certificatenumber", 
+								"type": "string",
+								"default": "",
+								"examples": [
+									"21424234234324"
+								],
+								"pattern": "^.*$"
+							}
+						}
+					}
+
+				}
+			}
+		}
+
+	}
+}
